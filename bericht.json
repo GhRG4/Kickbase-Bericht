@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-13T20:53:44+00:00",
+ "stand": "2026-12-13T21:50:21+00:00",
  "modus": "sammeln",
  "komplett": false,
  "beendete_spiele": 117,
  "konto_vorher": {
-  "verbraucht": 59,
+  "verbraucht": 72,
   "limit": 250
  },
  "quoten_spiele": 117,
@@ -12,21 +12,22 @@
   "verbraucht": 72,
   "limit": 250
  },
+ "vorsaison_spiele_gefunden": 306,
  "stopp": "Zeitbudget erreicht",
  "bestand": {
   "2026-27": {
-   "spiele_fertig": 71,
-   "einsaetze": 2219,
-   "punktsumme_geprueft": 2219,
+   "spiele_fertig": 117,
+   "einsaetze": 3657,
+   "punktsumme_geprueft": 3657,
    "punktsumme_abweichend": 0
   },
   "2025-26": {
-   "spiele_fertig": 0,
-   "einsaetze": 0,
-   "punktsumme_geprueft": 0,
+   "spiele_fertig": 9,
+   "einsaetze": 268,
+   "punktsumme_geprueft": 268,
    "punktsumme_abweichend": 0
   },
-  "spielerprofile": 0,
+  "spielerprofile": 437,
   "quoten_dateien": 117,
   "quoten_leer": 0,
   "challenges": 2
@@ -35,11 +36,9 @@
   "2026-12": 143
  },
  "kickbase_status": {
-  "200": 2420,
+  "200": 3282,
   "404": 2
  },
- "oddspapi_fehler": {
-  "fixtures 404": 2
- },
+ "oddspapi_fehler": {},
  "dauer_minuten": 50.0
 }
