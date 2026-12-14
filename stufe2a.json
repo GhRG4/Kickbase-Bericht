@@ -1,0 +1,37 @@
+{
+ "pruef_spieltage": 9,
+ "messlatte": {
+  "fehler": 42.448,
+  "fehler_nur_gespielte": 50.578,
+  "rangtreffer": 0.499,
+  "elf_punkte": 1562.889,
+  "elf_anteil_vom_ideal": 0.521
+ },
+ "stufe_2a": {
+  "fehler": 40.289,
+  "fehler_nur_gespielte": 50.174,
+  "rangtreffer": 0.546,
+  "elf_punkte": 1626.222,
+  "elf_anteil_vom_ideal": 0.541
+ },
+ "startelf_fehler": {
+  "gelernt": 0.1438,
+  "nur_anteil_letzte_5": 0.1684
+ },
+ "gewichte_startelf": {
+  "Grundwert": -4.34,
+  "Startelf letztes Spiel": 1.63,
+  "Startelf letzte 3": 1.3,
+  "Startelf letzte 5": 0.47,
+  "Startelf letzte 12": 1.6,
+  "Joker letzte 3": 1.23,
+  "Joker letzte 8": -0.15,
+  "Kader letztes Spiel": 2.1,
+  "Kader letzte 3": -0.91,
+  "Spiele ohne Einsatz": -1.69,
+  "Datenmenge": 0.23,
+  "Torwart": 0.18,
+  "Punkteniveau": 0.98,
+  "Saisonstart": -0.2
+ }
+}
