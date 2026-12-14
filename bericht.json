@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T07:46:54+00:00",
+ "stand": "2026-12-14T08:37:32+00:00",
  "modus": "sammeln",
  "komplett": false,
  "beendete_spiele": 117,
@@ -22,9 +22,9 @@
    "punktsumme_abweichend": 0
   },
   "2025-26": {
-   "spiele_fertig": 179,
-   "einsaetze": 4934,
-   "punktsumme_geprueft": 4934,
+   "spiele_fertig": 259,
+   "einsaetze": 7160,
+   "punktsumme_geprueft": 7160,
    "punktsumme_abweichend": 0
   },
   "spielerprofile": 437,
@@ -36,7 +36,7 @@
   "2026-12": 143
  },
  "kickbase_status": {
-  "200": 3439,
+  "200": 3299,
   "404": 2
  },
  "oddspapi_fehler": {},
