@@ -1,0 +1,86 @@
+{
+ "pruef_spieltage": 9,
+ "auswahl_auf_lernsaison": {
+  "ohne_2b": {
+   "fehler": 35.24,
+   "fehler_nur_gespielte": 46.669,
+   "rangtreffer": 0.606,
+   "elf_punkte": 1339.111,
+   "elf_anteil_vom_ideal": 0.487
+  },
+  "A_Spieleraktionen": {
+   "fehler": 34.808,
+   "fehler_nur_gespielte": 46.235,
+   "rangtreffer": 0.606,
+   "elf_punkte": 1494.222,
+   "elf_anteil_vom_ideal": 0.542
+  },
+  "B_plus_Teamstil": {
+   "fehler": 34.877,
+   "fehler_nur_gespielte": 46.282,
+   "rangtreffer": 0.602,
+   "elf_punkte": 1460.333,
+   "elf_anteil_vom_ideal": 0.529
+  },
+  "C_plus_Gegner": {
+   "fehler": 34.341,
+   "fehler_nur_gespielte": 45.293,
+   "rangtreffer": 0.607,
+   "elf_punkte": 1480.667,
+   "elf_anteil_vom_ideal": 0.538
+  }
+ },
+ "bremse": {
+  "A_Spieleraktionen": 1000,
+  "B_plus_Teamstil": 1000,
+  "C_plus_Gegner": 30
+ },
+ "gewaehlt": "C_plus_Gegner",
+ "pruefung": {
+  "ohne_2b": {
+   "fehler": 40.289,
+   "fehler_nur_gespielte": 50.174,
+   "rangtreffer": 0.546,
+   "elf_punkte": 1626.222,
+   "elf_anteil_vom_ideal": 0.541
+  },
+  "A_Spieleraktionen": {
+   "fehler": 39.689,
+   "fehler_nur_gespielte": 49.338,
+   "rangtreffer": 0.557,
+   "elf_punkte": 1667.444,
+   "elf_anteil_vom_ideal": 0.555
+  },
+  "B_plus_Teamstil": {
+   "fehler": 39.891,
+   "fehler_nur_gespielte": 49.211,
+   "rangtreffer": 0.557,
+   "elf_punkte": 1693.222,
+   "elf_anteil_vom_ideal": 0.567
+  },
+  "C_plus_Gegner": {
+   "fehler": 39.433,
+   "fehler_nur_gespielte": 48.091,
+   "rangtreffer": 0.569,
+   "elf_punkte": 1594.333,
+   "elf_anteil_vom_ideal": 0.531
+  }
+ },
+ "staerkste_gewichte_C": {
+  "Punkteniveau": -10.38,
+  "Heimspiel": 8.92,
+  "Torwart": 7.97,
+  "Eigenes Team Passspiel": 7.37,
+  "Spieler Passspiel": 6.4,
+  "Eigenes Team Spielergebnis": 6.1,
+  "Duell Passspiel": 5.96,
+  "Gegner Tore": -5.12,
+  "Spieler Abwehr": 4.47,
+  "Eigene Gegentore": 3.9,
+  "Duell Zweikampf": 3.39,
+  "Spieler Ballverlust": -2.23,
+  "Spieler Angriff": 2.23,
+  "Stürmer": 2.09,
+  "Gegner Gegentore": 2.07
+ }
+}
