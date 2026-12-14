@@ -1,0 +1,92 @@
+{
+ "spiele": 423,
+ "lern_spieltage": 29,
+ "pruef_spieltage": 9,
+ "kandidaten_je_spieltag": 419,
+ "punkte_durch_kandidaten_erfasst": 0.956,
+ "status_codes": {
+  "st=5 Startelf": 6689,
+  "st=3 nicht Startelf": 2591,
+  "st=8 Startelf": 1825,
+  "st=8 nicht Startelf": 980,
+  "st=4 Startelf": 23,
+  "st=4 nicht Startelf": 8
+ },
+ "verfahren": {
+  "Saisonschnitt": {
+   "einstellung": null,
+   "lernsaison": {
+    "fehler": 51.952,
+    "fehler_nur_gespielte": 47.336,
+    "rangtreffer": 0.319,
+    "elf_punkte": 1267.448,
+    "elf_anteil_vom_ideal": 0.463
+   },
+   "pruefung": {
+    "fehler": 54.215,
+    "fehler_nur_gespielte": 51.616,
+    "rangtreffer": 0.329,
+    "elf_punkte": 1288.667,
+    "elf_anteil_vom_ideal": 0.429
+   }
+  },
+  "Form": {
+   "einstellung": 8,
+   "lernsaison": {
+    "fehler": 52.146,
+    "fehler_nur_gespielte": 47.954,
+    "rangtreffer": 0.316,
+    "elf_punkte": 1243.172,
+    "elf_anteil_vom_ideal": 0.455
+   },
+   "pruefung": {
+    "fehler": 55.138,
+    "fehler_nur_gespielte": 52.822,
+    "rangtreffer": 0.325,
+    "elf_punkte": 1230.556,
+    "elf_anteil_vom_ideal": 0.413
+   }
+  },
+  "Form x Einsatz": {
+   "einstellung": [
+    12,
+    5
+   ],
+   "lernsaison": {
+    "fehler": 36.965,
+    "fehler_nur_gespielte": 47.12,
+    "rangtreffer": 0.551,
+    "elf_punkte": 1350.138,
+    "elf_anteil_vom_ideal": 0.491
+   },
+   "pruefung": {
+    "fehler": 43.859,
+    "fehler_nur_gespielte": 51.189,
+    "rangtreffer": 0.456,
+    "elf_punkte": 1503.889,
+    "elf_anteil_vom_ideal": 0.504
+   }
+  },
+  "Gewichtet x Einsatz": {
+   "einstellung": [
+    0.9,
+    3,
+    5
+   ],
+   "lernsaison": {
+    "fehler": 37.484,
+    "fehler_nur_gespielte": 46.311,
+    "rangtreffer": 0.568,
+    "elf_punkte": 1378.069,
+    "elf_anteil_vom_ideal": 0.502
+   },
+   "pruefung": {
+    "fehler": 44.384,
+    "fehler_nur_gespielte": 50.19,
+    "rangtreffer": 0.473,
+    "elf_punkte": 1485.667,
+    "elf_anteil_vom_ideal": 0.496
+   }
+  }
+ }
+}
