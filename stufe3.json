@@ -1,0 +1,190 @@
+{
+ "quoten_zuordnung": {
+  "zugeordnet": 117,
+  "ohne_quote": 0,
+  "schwach": 13,
+  "vertauscht": 0,
+  "spiele_2026_27": 117,
+  "mittlerer_restfehler": 0.00149
+ },
+ "fenster": {
+  "Lernsaison_Spieltag_16_bis_25": {
+   "E_Ridge": {
+    "fehler": 33.31,
+    "fehler_nur_gespielte": 43.62,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1479.2,
+    "elf_anteil_vom_ideal": 0.554
+   },
+   "F_Baeume": {
+    "fehler": 33.472,
+    "fehler_nur_gespielte": 43.809,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1433.6,
+    "elf_anteil_vom_ideal": 0.537
+   },
+   "G_Ridge_plus_Baeume": {
+    "fehler": 33.569,
+    "fehler_nur_gespielte": 43.767,
+    "rangtreffer": 0.614,
+    "elf_punkte": 1446.8,
+    "elf_anteil_vom_ideal": 0.54
+   },
+   "H_Mittel": {
+    "fehler": 33.223,
+    "fehler_nur_gespielte": 43.437,
+    "rangtreffer": 0.616,
+    "elf_punkte": 1440.6,
+    "elf_anteil_vom_ideal": 0.539
+   },
+   "fehler_je_position_E": {
+    "1": 22.6,
+    "2": 37.3,
+    "3": 35.3,
+    "4": 30.4,
+    "None": 6.5
+   },
+   "fehler_je_position_G": {
+    "1": 22.7,
+    "2": 37.6,
+    "3": 35.6,
+    "4": 30.7,
+    "None": 7.5
+   }
+  },
+  "Lernsaison_Spieltag_26_bis_34": {
+   "E_Ridge": {
+    "fehler": 34.378,
+    "fehler_nur_gespielte": 45.337,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1458.778,
+    "elf_anteil_vom_ideal": 0.53
+   },
+   "F_Baeume": {
+    "fehler": 34.732,
+    "fehler_nur_gespielte": 46.161,
+    "rangtreffer": 0.605,
+    "elf_punkte": 1492.667,
+    "elf_anteil_vom_ideal": 0.543
+   },
+   "G_Ridge_plus_Baeume": {
+    "fehler": 34.45,
+    "fehler_nur_gespielte": 45.514,
+    "rangtreffer": 0.607,
+    "elf_punkte": 1458.0,
+    "elf_anteil_vom_ideal": 0.53
+   },
+   "H_Mittel": {
+    "fehler": 34.465,
+    "fehler_nur_gespielte": 45.609,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1488.222,
+    "elf_anteil_vom_ideal": 0.541
+   },
+   "fehler_je_position_E": {
+    "1": 25.1,
+    "2": 35.2,
+    "3": 37.2,
+    "4": 34.8,
+    "None": 5.4
+   },
+   "fehler_je_position_G": {
+    "1": 25.0,
+    "2": 35.3,
+    "3": 37.3,
+    "4": 35.0,
+    "None": 5.6
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_9": {
+   "E_Ridge": {
+    "fehler": 39.166,
+    "fehler_nur_gespielte": 47.684,
+    "rangtreffer": 0.571,
+    "elf_punkte": 1663.222,
+    "elf_anteil_vom_ideal": 0.554
+   },
+   "F_Baeume": {
+    "fehler": 39.213,
+    "fehler_nur_gespielte": 48.108,
+    "rangtreffer": 0.572,
+    "elf_punkte": 1655.444,
+    "elf_anteil_vom_ideal": 0.552
+   },
+   "G_Ridge_plus_Baeume": {
+    "fehler": 39.242,
+    "fehler_nur_gespielte": 47.931,
+    "rangtreffer": 0.568,
+    "elf_punkte": 1608.778,
+    "elf_anteil_vom_ideal": 0.537
+   },
+   "H_Mittel": {
+    "fehler": 39.123,
+    "fehler_nur_gespielte": 47.793,
+    "rangtreffer": 0.574,
+    "elf_punkte": 1715.111,
+    "elf_anteil_vom_ideal": 0.572
+   },
+   "fehler_je_position_E": {
+    "1": 32.6,
+    "2": 38.6,
+    "3": 40.1,
+    "4": 42.8,
+    "None": 6.3
+   },
+   "fehler_je_position_G": {
+    "1": 32.7,
+    "2": 38.7,
+    "3": 40.1,
+    "4": 43.0,
+    "None": 6.1
+   }
+  }
+ },
+ "baum_einstellung": {
+  "gewaehlt": [
+   2,
+   100,
+   0.05,
+   80
+  ],
+  "fehler_je_einstellung": {
+   "(2, 100, 0.05, 80)": 34.45,
+   "(3, 100, 0.05, 60)": 34.622,
+   "(3, 250, 0.03, 60)": 34.831,
+   "(4, 150, 0.03, 40)": 34.547
+  }
+ },
+ "wichtigkeit_der_werte": {
+  "nach_gruppe": {
+   "Spieler": 0.078,
+   "Team": -0.09,
+   "Gegner": 0.301,
+   "Spielausgang": 0.109,
+   "Verhältnisse": 0.033,
+   "Startelf": 0.039
+  },
+  "einzelne_werte": {
+   "Gegner lässt zu Ballverlust": 0.126,
+   "Duell Zweikampf": 0.086,
+   "Zu-Null-Chance": 0.067,
+   "Gegner lässt zu Zweikampf": 0.063,
+   "Eigenes Team Spielergebnis": 0.06,
+   "Gegner lässt zu Abwehr": 0.039,
+   "Gegner lässt zu Passspiel": 0.034,
+   "Spieler Passspiel": 0.03,
+   "Anteil am Team Ballverlust": 0.028,
+   "Team minus Gegner-Zulassung Spielergebnis": 0.022,
+   "Eigenes Team Abwehr": 0.018,
+   "Eigenes Team Zweikampf": 0.016,
+   "Gegner Tore": 0.016,
+   "Startelf": 0.013,
+   "Eigenes Team Passspiel": 0.011
+  }
+ },
+ "urteil": {
+  "F_Baeume": 0,
+  "G_Ridge_plus_Baeume": 0,
+  "H_Mittel": 2
+ }
+}
