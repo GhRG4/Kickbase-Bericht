@@ -1,0 +1,94 @@
+{
+ "pruef_spieltage": 9,
+ "quoten_zuordnung": {
+  "zugeordnet": 117,
+  "ohne_quote": 0,
+  "schwach": 13,
+  "vertauscht": 0,
+  "spiele_2026_27": 117,
+  "mittlerer_restfehler": 0.00149
+ },
+ "spielausgang_guete_1X2": {
+  "Quoten": {
+   "log_verlust": 0.9669,
+   "spiele": 81
+  },
+  "Teamstaerke": {
+   "log_verlust": 0.9994,
+   "spiele": 81
+  },
+  "Teamstaerke_nur_Spiele_mit_Quote": {
+   "log_verlust": 0.9994,
+   "spiele": 81
+  }
+ },
+ "auswahl_auf_lernsaison": {
+  "C_Referenz_aus_2b": {
+   "fehler": 34.341,
+   "fehler_nur_gespielte": 45.293,
+   "rangtreffer": 0.607,
+   "elf_punkte": 1480.667,
+   "elf_anteil_vom_ideal": 0.538
+  },
+  "D_plus_Teamstaerke": {
+   "fehler": 34.378,
+   "fehler_nur_gespielte": 45.337,
+   "rangtreffer": 0.609,
+   "elf_punkte": 1458.778,
+   "elf_anteil_vom_ideal": 0.53
+  },
+  "E_plus_Quoten": {
+   "fehler": 34.378,
+   "fehler_nur_gespielte": 45.337,
+   "rangtreffer": 0.609,
+   "elf_punkte": 1458.778,
+   "elf_anteil_vom_ideal": 0.53
+  }
+ },
+ "bremse": {
+  "C_Referenz_aus_2b": 30,
+  "D_plus_Teamstaerke": 300,
+  "E_plus_Quoten": 300
+ },
+ "pruefung": {
+  "C_Referenz_aus_2b": {
+   "fehler": 39.433,
+   "fehler_nur_gespielte": 48.091,
+   "rangtreffer": 0.569,
+   "elf_punkte": 1594.333,
+   "elf_anteil_vom_ideal": 0.531
+  },
+  "D_plus_Teamstaerke": {
+   "fehler": 39.287,
+   "fehler_nur_gespielte": 47.911,
+   "rangtreffer": 0.571,
+   "elf_punkte": 1679.222,
+   "elf_anteil_vom_ideal": 0.56
+  },
+  "E_plus_Quoten": {
+   "fehler": 39.17,
+   "fehler_nur_gespielte": 47.687,
+   "rangtreffer": 0.571,
+   "elf_punkte": 1663.222,
+   "elf_anteil_vom_ideal": 0.554
+  }
+ },
+ "stufe_2b_aus_bericht": "Fehler 39,433, Rangtreffer 0,569, Elf 1594",
+ "staerkste_gewichte_E": {
+  "Torwart": 6.52,
+  "Heimspiel": 6.17,
+  "Eigenes Team Passspiel": 5.66,
+  "Siegchance": 4.59,
+  "Duell Passspiel": 4.58,
+  "Punkteniveau": -4.57,
+  "Zu-Null / Pos1": -3.93,
+  "Eigene Gegentore": 3.7,
+  "Spieler Passspiel": 3.57,
+  "Eigene Tore": -3.18,
+  "Spieler Ballverlust": -3.08,
+  "Spieler Spielergebnis": -2.97,
+  "Duell Zweikampf": 2.81,
+  "Eigenes Team Spielergebnis": 2.53,
+  "Erw. Tore eigen": 2.25
+ }
+}
