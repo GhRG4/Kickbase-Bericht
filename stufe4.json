@@ -1,0 +1,332 @@
+{
+ "quoten_zuordnung": {
+  "zugeordnet": 117,
+  "ohne_quote": 0,
+  "schwach": 13,
+  "vertauscht": 0,
+  "spiele_2026_27": 117,
+  "mittlerer_restfehler": 0.00149
+ },
+ "anzahl_feine_aktionen": 40,
+ "feine_aktionen": [
+  "Forward zone pass",
+  "Possession lost",
+  "Cleared (in the box)",
+  "Played Minutes Bonus",
+  "Pass final Third",
+  "Game Won",
+  "Team Goal",
+  "Goal conceded",
+  "Game Lost",
+  "Tackle won",
+  "Shot on goal",
+  "Aerial won",
+  "Ball intercepted",
+  "Shot Assist",
+  "Starting 11",
+  "Goal (Midfielder)",
+  "Goal (Striker)",
+  "Contest won",
+  "Shot blocked",
+  "Cleared (outside the box)",
+  "Shot on Goal (far away)",
+  "Shot on Target (blocked)",
+  "Big Chance missed",
+  "Accurate long Ball",
+  "Challenge lost",
+  "Goal (Defender)",
+  "Assist (Midfielder)",
+  "Goal (Substitute)",
+  "Foul",
+  "Clean Sheet (Defender)",
+  "Aerial lost",
+  "Shot saved (GK)",
+  "Yellow Card",
+  "Cross",
+  "Mistake before Goal",
+  "Clean Sheet (Midfielder)",
+  "Shot on Target (narrow miss)",
+  "Dive Save (GK)",
+  "Big Chance Created",
+  "Deadly Pass"
+ ],
+ "fenster": {
+  "Lernsaison_Spieltag_16_bis_25": {
+   "E_Referenz": {
+    "fehler": 33.31,
+    "fehler_nur_gespielte": 43.62,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1479.2,
+    "elf_anteil_vom_ideal": 0.554
+   },
+   "I_Umstaende": {
+    "fehler": 33.377,
+    "fehler_nur_gespielte": 43.68,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1433.2,
+    "elf_anteil_vom_ideal": 0.536
+   },
+   "J_Heimeffekt": {
+    "fehler": 33.33,
+    "fehler_nur_gespielte": 43.644,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1495.9,
+    "elf_anteil_vom_ideal": 0.56
+   },
+   "K_Feine_Aktionen": {
+    "fehler": 33.474,
+    "fehler_nur_gespielte": 44.321,
+    "rangtreffer": 0.611,
+    "elf_punkte": 1458.6,
+    "elf_anteil_vom_ideal": 0.548
+   },
+   "L_Alles": {
+    "fehler": 33.457,
+    "fehler_nur_gespielte": 44.291,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1480.3,
+    "elf_anteil_vom_ideal": 0.557
+   }
+  },
+  "Lernsaison_Spieltag_26_bis_34": {
+   "E_Referenz": {
+    "fehler": 34.378,
+    "fehler_nur_gespielte": 45.337,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1458.778,
+    "elf_anteil_vom_ideal": 0.53
+   },
+   "I_Umstaende": {
+    "fehler": 34.458,
+    "fehler_nur_gespielte": 45.352,
+    "rangtreffer": 0.611,
+    "elf_punkte": 1467.0,
+    "elf_anteil_vom_ideal": 0.533
+   },
+   "J_Heimeffekt": {
+    "fehler": 34.365,
+    "fehler_nur_gespielte": 45.309,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1450.778,
+    "elf_anteil_vom_ideal": 0.527
+   },
+   "K_Feine_Aktionen": {
+    "fehler": 34.623,
+    "fehler_nur_gespielte": 45.834,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1427.667,
+    "elf_anteil_vom_ideal": 0.519
+   },
+   "L_Alles": {
+    "fehler": 34.599,
+    "fehler_nur_gespielte": 45.77,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1472.0,
+    "elf_anteil_vom_ideal": 0.534
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_9": {
+   "E_Referenz": {
+    "fehler": 39.166,
+    "fehler_nur_gespielte": 47.684,
+    "rangtreffer": 0.571,
+    "elf_punkte": 1663.222,
+    "elf_anteil_vom_ideal": 0.554
+   },
+   "I_Umstaende": {
+    "fehler": 39.205,
+    "fehler_nur_gespielte": 47.725,
+    "rangtreffer": 0.572,
+    "elf_punkte": 1671.556,
+    "elf_anteil_vom_ideal": 0.557
+   },
+   "J_Heimeffekt": {
+    "fehler": 39.236,
+    "fehler_nur_gespielte": 47.788,
+    "rangtreffer": 0.569,
+    "elf_punkte": 1630.111,
+    "elf_anteil_vom_ideal": 0.543
+   },
+   "K_Feine_Aktionen": {
+    "fehler": 39.352,
+    "fehler_nur_gespielte": 48.78,
+    "rangtreffer": 0.563,
+    "elf_punkte": 1694.0,
+    "elf_anteil_vom_ideal": 0.566
+   },
+   "L_Alles": {
+    "fehler": 39.291,
+    "fehler_nur_gespielte": 48.633,
+    "rangtreffer": 0.565,
+    "elf_punkte": 1672.889,
+    "elf_anteil_vom_ideal": 0.557
+   },
+   "fehler_je_position_E": {
+    "1": 32.6,
+    "2": 38.6,
+    "3": 40.1,
+    "4": 42.8,
+    "None": 6.3
+   },
+   "fehler_je_position_L": {
+    "1": 33.1,
+    "2": 38.6,
+    "3": 40.4,
+    "4": 42.7,
+    "None": 3.1
+   }
+  }
+ },
+ "bremse": {
+  "E_Referenz": 300,
+  "I_Umstaende": 1000,
+  "J_Heimeffekt": 300,
+  "K_Feine_Aktionen": 30000,
+  "L_Alles": 30000
+ },
+ "urteil_anzahl_zeitraeume_besser_als_E": {
+  "I_Umstaende": 0,
+  "J_Heimeffekt": 1,
+  "K_Feine_Aktionen": 0,
+  "L_Alles": 0
+ },
+ "staerkste_gewichte_L": {
+  "Heimspiel": 1.45,
+  "Siegchance": 0.98,
+  "Niederlagenchance": -0.94,
+  "Erw. Tore eigen": 0.87,
+  "Team-Heimeffekt Passspiel": 0.84,
+  "Erw. Tore Gegner": -0.83,
+  "Team-Heimeffekt Tordifferenz": 0.75,
+  "Duell Passspiel": 0.71,
+  "Zu-Null-Chance": 0.7,
+  "Eigenes Team Passspiel": 0.69,
+  "Duell Zweikampf": 0.67,
+  "Team-Heimeffekt Angriff": 0.64,
+  "Gegner Tore": -0.57,
+  "Gegner lässt zu: Goal conceded": 0.56,
+  "Gegner lässt zu Passspiel": 0.53,
+  "Duell: Goal conceded": -0.51,
+  "Gegner lässt zu: Challenge lost": 0.48,
+  "Gegner lässt zu Zweikampf": 0.46,
+  "Persönlicher Heimeffekt": 0.46,
+  "Eigenes Team Zweikampf": 0.44
+ },
+ "heimeffekt_pruefung": {
+  "spieler": 293,
+  "mittlerer_heimvorteil_punkte": 14.5,
+  "streuung_der_heimvorteile": 23.7,
+  "streuung_bei_reinem_zufall": 24.4,
+  "korrelation_der_haelften": -0.02,
+  "korrelation_bei_reinem_zufall_mittel_und_95": [
+   0.008,
+   0.1
+  ]
+ },
+ "chaibi": {
+  "spiele": [
+   [
+    "2025-26",
+    32,
+    "H",
+    26,
+    56
+   ],
+   [
+    "2025-26",
+    33,
+    "A",
+    11,
+    85
+   ],
+   [
+    "2025-26",
+    34,
+    "H",
+    52,
+    51
+   ],
+   [
+    "2026-27",
+    1,
+    "A",
+    79,
+    79
+   ],
+   [
+    "2026-27",
+    2,
+    "H",
+    28,
+    50
+   ],
+   [
+    "2026-27",
+    5,
+    "A",
+    -8,
+    47
+   ],
+   [
+    "2026-27",
+    6,
+    "H",
+    139,
+    79
+   ],
+   [
+    "2026-27",
+    7,
+    "A",
+    41,
+    85
+   ],
+   [
+    "2026-27",
+    8,
+    "H",
+    186,
+    81
+   ],
+   [
+    "2026-27",
+    9,
+    "A",
+    184,
+    90
+   ],
+   [
+    "2026-27",
+    10,
+    "H",
+    187,
+    97
+   ],
+   [
+    "2026-27",
+    11,
+    "A",
+    79,
+    104
+   ],
+   [
+    "2026-27",
+    12,
+    "H",
+    256,
+    102
+   ],
+   [
+    "2026-27",
+    13,
+    "A",
+    90,
+    114
+   ]
+  ],
+  "schnitt_heim": 97,
+  "schnitt_auswaerts": 83,
+  "anzahl_heim": 18,
+  "anzahl_auswaerts": 19
+ }
+}
