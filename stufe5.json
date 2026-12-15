@@ -1,0 +1,626 @@
+{
+ "preise": {
+  "spieler_mit_preisreihe": 437,
+  "felder": [
+   "dt",
+   "mv"
+  ],
+  "frueheste_reihe_beginnt": "2025-12-13",
+  "letzte_reihe_endet": "2026-12-13"
+ },
+ "kontrolle_2026_27_spieltag_1_bis_9": {
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 60%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 133.0,
+   "strategien": {
+    "Modell": {
+     "mittel": 1057.7,
+     "anteil_vom_ideal": 0.507,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 280.3,
+      "standardfehler": 109.0,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 234.4,
+      "standardfehler": 154.1,
+      "spieltage_besser": 5
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1107.3,
+     "anteil_vom_ideal": 0.531,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 330.0,
+      "standardfehler": 168.6,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 284.1,
+      "standardfehler": 102.7,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 823.2,
+     "anteil_vom_ideal": 0.395
+    },
+    "Teuerste_Spieler": {
+     "mittel": 777.3,
+     "anteil_vom_ideal": 0.373
+    },
+    "Zufall": {
+     "mittel": 332.9,
+     "anteil_vom_ideal": 0.16
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2086.3,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 80%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 177.4,
+   "strategien": {
+    "Modell": {
+     "mittel": 1109.8,
+     "anteil_vom_ideal": 0.529,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 165.3,
+      "standardfehler": 98.3,
+      "spieltage_besser": 7
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 133.6,
+      "standardfehler": 72.6,
+      "spieltage_besser": 6
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1238.8,
+     "anteil_vom_ideal": 0.59,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 294.3,
+      "standardfehler": 139.2,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 262.6,
+      "standardfehler": 126.4,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 976.2,
+     "anteil_vom_ideal": 0.465
+    },
+    "Teuerste_Spieler": {
+     "mittel": 944.4,
+     "anteil_vom_ideal": 0.45
+    },
+    "Zufall": {
+     "mittel": 346.6,
+     "anteil_vom_ideal": 0.165
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2099.7,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 100%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 221.7,
+   "strategien": {
+    "Modell": {
+     "mittel": 1205.2,
+     "anteil_vom_ideal": 0.574,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 152.7,
+      "standardfehler": 142.6,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 147.1,
+      "standardfehler": 75.7,
+      "spieltage_besser": 7
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1163.9,
+     "anteil_vom_ideal": 0.554,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 111.3,
+      "standardfehler": 112.9,
+      "spieltage_besser": 5
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 105.8,
+      "standardfehler": 133.2,
+      "spieltage_besser": 7
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1058.1,
+     "anteil_vom_ideal": 0.504
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1052.6,
+     "anteil_vom_ideal": 0.501
+    },
+    "Zufall": {
+     "mittel": 388.3,
+     "anteil_vom_ideal": 0.185
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2099.7,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 60%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 265.7,
+   "strategien": {
+    "Modell": {
+     "mittel": 1286.2,
+     "anteil_vom_ideal": 0.438,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 249.9,
+      "standardfehler": 118.6,
+      "spieltage_besser": 7
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 162.3,
+      "standardfehler": 105.6,
+      "spieltage_besser": 7
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1605.3,
+     "anteil_vom_ideal": 0.547,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 569.0,
+      "standardfehler": 106.2,
+      "spieltage_besser": 9
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 481.4,
+      "standardfehler": 101.8,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1123.9,
+     "anteil_vom_ideal": 0.383
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1036.3,
+     "anteil_vom_ideal": 0.353
+    },
+    "Zufall": {
+     "mittel": 583.4,
+     "anteil_vom_ideal": 0.199
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2934.0,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 80%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 354.2,
+   "strategien": {
+    "Modell": {
+     "mittel": 1569.1,
+     "anteil_vom_ideal": 0.532,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 121.0,
+      "standardfehler": 115.4,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 232.7,
+      "standardfehler": 105.0,
+      "spieltage_besser": 6
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1746.9,
+     "anteil_vom_ideal": 0.592,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 298.8,
+      "standardfehler": 101.7,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 410.4,
+      "standardfehler": 142.7,
+      "spieltage_besser": 7
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1336.4,
+     "anteil_vom_ideal": 0.453
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1448.1,
+     "anteil_vom_ideal": 0.491
+    },
+    "Zufall": {
+     "mittel": 604.8,
+     "anteil_vom_ideal": 0.205
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2949.3,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 100%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 442.8,
+   "strategien": {
+    "Modell": {
+     "mittel": 1696.2,
+     "anteil_vom_ideal": 0.575,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 53.4,
+      "standardfehler": 104.4,
+      "spieltage_besser": 4
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 123.1,
+      "standardfehler": 102.7,
+      "spieltage_besser": 6
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1820.4,
+     "anteil_vom_ideal": 0.617,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 177.7,
+      "standardfehler": 90.1,
+      "spieltage_besser": 7
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 247.3,
+      "standardfehler": 95.3,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1573.1,
+     "anteil_vom_ideal": 0.533
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1642.8,
+     "anteil_vom_ideal": 0.557
+    },
+    "Zufall": {
+     "mittel": 716.7,
+     "anteil_vom_ideal": 0.243
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2949.3,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  }
+ },
+ "lernsaison_2025_26_ab_spieltag_16": {
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 60%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 133.1,
+   "strategien": {
+    "Modell": {
+     "mittel": 782.7,
+     "anteil_vom_ideal": 0.432,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 117.8,
+      "standardfehler": 91.1,
+      "spieltage_besser": 10
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 82.6,
+      "standardfehler": 61.1,
+      "spieltage_besser": 12
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 945.2,
+     "anteil_vom_ideal": 0.522,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 280.3,
+      "standardfehler": 77.3,
+      "spieltage_besser": 14
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 245.1,
+      "standardfehler": 85.5,
+      "spieltage_besser": 14
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 700.1,
+     "anteil_vom_ideal": 0.386
+    },
+    "Teuerste_Spieler": {
+     "mittel": 664.9,
+     "anteil_vom_ideal": 0.367
+    },
+    "Zufall": {
+     "mittel": 325.3,
+     "anteil_vom_ideal": 0.18
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1811.3,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 80%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 177.4,
+   "strategien": {
+    "Modell": {
+     "mittel": 877.1,
+     "anteil_vom_ideal": 0.477,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 37.4,
+      "standardfehler": 87.1,
+      "spieltage_besser": 10
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 63.5,
+      "standardfehler": 84.7,
+      "spieltage_besser": 12
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1009.5,
+     "anteil_vom_ideal": 0.549,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 169.8,
+      "standardfehler": 72.2,
+      "spieltage_besser": 13
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 195.9,
+      "standardfehler": 120.0,
+      "spieltage_besser": 12
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 813.5,
+     "anteil_vom_ideal": 0.443
+    },
+    "Teuerste_Spieler": {
+     "mittel": 839.6,
+     "anteil_vom_ideal": 0.457
+    },
+    "Zufall": {
+     "mittel": 335.2,
+     "anteil_vom_ideal": 0.182
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1837.7,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 100%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 221.8,
+   "strategien": {
+    "Modell": {
+     "mittel": 1016.4,
+     "anteil_vom_ideal": 0.553,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 67.8,
+      "standardfehler": 79.1,
+      "spieltage_besser": 12
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 49.6,
+      "standardfehler": 52.0,
+      "spieltage_besser": 12
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1014.6,
+     "anteil_vom_ideal": 0.552,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 66.0,
+      "standardfehler": 59.3,
+      "spieltage_besser": 11
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 47.8,
+      "standardfehler": 90.7,
+      "spieltage_besser": 11
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 966.8,
+     "anteil_vom_ideal": 0.526
+    },
+    "Teuerste_Spieler": {
+     "mittel": 948.6,
+     "anteil_vom_ideal": 0.516
+    },
+    "Zufall": {
+     "mittel": 308.6,
+     "anteil_vom_ideal": 0.168
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1837.7,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 60%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 266.1,
+   "strategien": {
+    "Modell": {
+     "mittel": 1206.0,
+     "anteil_vom_ideal": 0.469,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 296.1,
+      "standardfehler": 86.7,
+      "spieltage_besser": 15
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 72.0,
+      "standardfehler": 66.3,
+      "spieltage_besser": 13
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1417.3,
+     "anteil_vom_ideal": 0.552,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 507.4,
+      "standardfehler": 80.2,
+      "spieltage_besser": 16
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 283.3,
+      "standardfehler": 89.9,
+      "spieltage_besser": 16
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1134.0,
+     "anteil_vom_ideal": 0.441
+    },
+    "Teuerste_Spieler": {
+     "mittel": 909.9,
+     "anteil_vom_ideal": 0.354
+    },
+    "Zufall": {
+     "mittel": 547.5,
+     "anteil_vom_ideal": 0.213
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2569.3,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 80%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 354.8,
+   "strategien": {
+    "Modell": {
+     "mittel": 1369.6,
+     "anteil_vom_ideal": 0.53,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 135.7,
+      "standardfehler": 83.0,
+      "spieltage_besser": 13
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 38.8,
+      "standardfehler": 48.9,
+      "spieltage_besser": 9
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1623.6,
+     "anteil_vom_ideal": 0.629,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 389.7,
+      "standardfehler": 54.7,
+      "spieltage_besser": 18
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 292.8,
+      "standardfehler": 69.9,
+      "spieltage_besser": 16
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1330.8,
+     "anteil_vom_ideal": 0.515
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1233.9,
+     "anteil_vom_ideal": 0.478
+    },
+    "Zufall": {
+     "mittel": 580.5,
+     "anteil_vom_ideal": 0.225
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2581.9,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 100%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 443.5,
+   "strategien": {
+    "Modell": {
+     "mittel": 1514.1,
+     "anteil_vom_ideal": 0.586,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 63.2,
+      "standardfehler": 51.2,
+      "spieltage_besser": 12
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 154.3,
+      "standardfehler": 50.2,
+      "spieltage_besser": 14
+     }
+    },
+    "Modell_mit_bekannter_Startelf": {
+     "mittel": 1664.6,
+     "anteil_vom_ideal": 0.645,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 213.7,
+      "standardfehler": 50.3,
+      "spieltage_besser": 17
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 304.8,
+      "standardfehler": 63.4,
+      "spieltage_besser": 16
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1359.8,
+     "anteil_vom_ideal": 0.527
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1450.9,
+     "anteil_vom_ideal": 0.562
+    },
+    "Zufall": {
+     "mittel": 564.4,
+     "anteil_vom_ideal": 0.219
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2582.5,
+     "anteil_vom_ideal": 1.0
+    }
+   }
+  }
+ },
+ "regeln_standard": {
+  "anzahl": 6,
+  "formation": [
+   2,
+   2,
+   1
+  ],
+  "max_verein": 1,
+  "budget": 200000000.0,
+  "kapitaen": true
+ }
+}
