@@ -1,0 +1,227 @@
+{
+ "anteil_mit_marktwert": {
+  "Lernsaison_1_bis_15": 0.055,
+  "Lernsaison_16_bis_34": 0.56,
+  "Kontrolle_2026_27": 0.88
+ },
+ "fenster": {
+  "Lernsaison_Spieltag_26_bis_34": {
+   "E_Referenz": {
+    "fehler": 34.378,
+    "fehler_nur_gespielte": 45.337,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1458.778,
+    "elf_anteil_vom_ideal": 0.53
+   },
+   "M_Marktwert": {
+    "fehler": 34.355,
+    "fehler_nur_gespielte": 45.481,
+    "rangtreffer": 0.607,
+    "elf_punkte": 1464.889,
+    "elf_anteil_vom_ideal": 0.533
+   },
+   "N_Elfmeter": {
+    "fehler": 34.396,
+    "fehler_nur_gespielte": 45.319,
+    "rangtreffer": 0.609,
+    "elf_punkte": 1466.667,
+    "elf_anteil_vom_ideal": 0.533
+   },
+   "O_Beides": {
+    "fehler": 34.362,
+    "fehler_nur_gespielte": 45.451,
+    "rangtreffer": 0.607,
+    "elf_punkte": 1439.778,
+    "elf_anteil_vom_ideal": 0.523
+   },
+   "fehler_je_position": {
+    "E_Referenz": {
+     "1": 25.1,
+     "2": 35.2,
+     "3": 37.2,
+     "4": 34.8,
+     "None": 5.4
+    },
+    "O_Beides": {
+     "1": 25.0,
+     "2": 35.3,
+     "3": 37.1,
+     "4": 34.7,
+     "None": 5.5
+    }
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_5": {
+   "E_Referenz": {
+    "fehler": 40.114,
+    "fehler_nur_gespielte": 50.74,
+    "rangtreffer": 0.558,
+    "elf_punkte": 1758.6,
+    "elf_anteil_vom_ideal": 0.561
+   },
+   "M_Marktwert": {
+    "fehler": 39.915,
+    "fehler_nur_gespielte": 50.595,
+    "rangtreffer": 0.564,
+    "elf_punkte": 1769.6,
+    "elf_anteil_vom_ideal": 0.564
+   },
+   "N_Elfmeter": {
+    "fehler": 40.084,
+    "fehler_nur_gespielte": 50.686,
+    "rangtreffer": 0.557,
+    "elf_punkte": 1816.4,
+    "elf_anteil_vom_ideal": 0.58
+   },
+   "O_Beides": {
+    "fehler": 39.916,
+    "fehler_nur_gespielte": 50.568,
+    "rangtreffer": 0.562,
+    "elf_punkte": 1820.0,
+    "elf_anteil_vom_ideal": 0.581
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_6_bis_9": {
+   "E_Referenz": {
+    "fehler": 37.959,
+    "fehler_nur_gespielte": 44.141,
+    "rangtreffer": 0.588,
+    "elf_punkte": 1544.0,
+    "elf_anteil_vom_ideal": 0.546
+   },
+   "M_Marktwert": {
+    "fehler": 37.867,
+    "fehler_nur_gespielte": 44.19,
+    "rangtreffer": 0.59,
+    "elf_punkte": 1457.5,
+    "elf_anteil_vom_ideal": 0.513
+   },
+   "N_Elfmeter": {
+    "fehler": 38.013,
+    "fehler_nur_gespielte": 44.184,
+    "rangtreffer": 0.588,
+    "elf_punkte": 1536.75,
+    "elf_anteil_vom_ideal": 0.542
+   },
+   "O_Beides": {
+    "fehler": 37.93,
+    "fehler_nur_gespielte": 44.218,
+    "rangtreffer": 0.59,
+    "elf_punkte": 1536.75,
+    "elf_anteil_vom_ideal": 0.542
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_9": {
+   "E_Referenz": {
+    "fehler": 39.166,
+    "fehler_nur_gespielte": 47.684,
+    "rangtreffer": 0.571,
+    "elf_punkte": 1663.222,
+    "elf_anteil_vom_ideal": 0.554
+   },
+   "M_Marktwert": {
+    "fehler": 39.014,
+    "fehler_nur_gespielte": 47.629,
+    "rangtreffer": 0.576,
+    "elf_punkte": 1630.889,
+    "elf_anteil_vom_ideal": 0.541
+   },
+   "N_Elfmeter": {
+    "fehler": 39.173,
+    "fehler_nur_gespielte": 47.675,
+    "rangtreffer": 0.571,
+    "elf_punkte": 1692.111,
+    "elf_anteil_vom_ideal": 0.563
+   },
+   "O_Beides": {
+    "fehler": 39.043,
+    "fehler_nur_gespielte": 47.628,
+    "rangtreffer": 0.574,
+    "elf_punkte": 1694.111,
+    "elf_anteil_vom_ideal": 0.563
+   },
+   "fehler_je_position": {
+    "E_Referenz": {
+     "1": 32.6,
+     "2": 38.6,
+     "3": 40.1,
+     "4": 42.8,
+     "None": 6.3
+    },
+    "O_Beides": {
+     "1": 32.4,
+     "2": 38.5,
+     "3": 40.1,
+     "4": 42.4,
+     "None": 5.9
+    }
+   }
+  }
+ },
+ "bremse": {
+  "E_Referenz": 300,
+  "M_Marktwert": 300,
+  "N_Elfmeter": 300,
+  "O_Beides": 300
+ },
+ "urteil_anzahl_zeitraeume_besser_als_E": {
+  "M_Marktwert": 3,
+  "N_Elfmeter": 1,
+  "O_Beides": 3
+ },
+ "staerkste_gewichte_O": {
+  "Torwart": 6.98,
+  "Punkteniveau": -6.65,
+  "Heimspiel": 6.23,
+  "Eigenes Team Passspiel": 5.99,
+  "Duell Passspiel": 4.67,
+  "Siegchance": 4.4,
+  "Zu-Null / Pos1": -3.93,
+  "Eigene Gegentore": 3.93,
+  "Spieler Passspiel": 3.74,
+  "Duell Zweikampf": 3.42,
+  "Eigene Tore": -3.32,
+  "Eigenes Team Spielergebnis": 3.11,
+  "Spieler Spielergebnis": -2.72,
+  "Spieler Ballverlust": -2.71,
+  "Spieler Abwehr": 2.63
+ },
+ "gewichte_neue_merkmale": {
+  "hat Marktwert": 1.54,
+  "Marktwert (log)": -0.59,
+  "Rang in der Position": 2.17,
+  "Marktwert-Änderung 14 Tage": -0.41,
+  "Marktwert-Änderung 30 Tage": 0.11,
+  "Anteil an Elfmetern des Teams": 2.44,
+  "Elfmeterversuche (60 Spiele)": -0.11,
+  "Erwartete Elfmeter je Spiel": 0.2,
+  "Startelf": -1.67
+ },
+ "elfmeter_beispiele_letzter_spieltag": [
+  {
+   "spieler": "7226",
+   "anteil": 0.81,
+   "erwartete_elfmeter_je_spiel": 0.211
+  },
+  {
+   "spieler": "1639",
+   "anteil": 0.75,
+   "erwartete_elfmeter_je_spiel": 0.18
+  },
+  {
+   "spieler": "11010",
+   "anteil": 0.6,
+   "erwartete_elfmeter_je_spiel": 0.132
+  },
+  {
+   "spieler": "2746",
+   "anteil": 0.58,
+   "erwartete_elfmeter_je_spiel": 0.128
+  },
+  {
+   "spieler": "1815",
+   "anteil": 0.64,
+   "erwartete_elfmeter_je_spiel": 0.127
+  }
+ ]
+}
