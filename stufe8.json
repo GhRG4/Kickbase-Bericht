@@ -1,0 +1,1675 @@
+{
+ "kontrolle_2026_27_spieltag_1_bis_9": {
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 60%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 133.0,
+   "strategien": {
+    "Sicher": {
+     "mittel": 979.7,
+     "streuung_der_spieltage": 396.6,
+     "anteil_vom_ideal": 0.47,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Ausgewogen": {
+     "mittel": 1025.1,
+     "streuung_der_spieltage": 374.3,
+     "anteil_vom_ideal": 0.491,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 159.9,
+      "standardfehler": 104.5,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 201.9,
+      "standardfehler": 166.2,
+      "spieltage_besser": 6
+     }
+    },
+    "Mutig": {
+     "mittel": 968.9,
+     "streuung_der_spieltage": 377.4,
+     "anteil_vom_ideal": 0.464,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Sehr_mutig": {
+     "mittel": 916.3,
+     "streuung_der_spieltage": 391.4,
+     "anteil_vom_ideal": 0.439,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1207.0,
+     "streuung_der_spieltage": 295.0,
+     "anteil_vom_ideal": 0.579,
+     "spitzentage_ueber_115_prozent": 0.56,
+     "schlechte_tage_unter_85_prozent": 0.0,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 341.8,
+      "standardfehler": 82.7,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 383.8,
+      "standardfehler": 135.3,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 823.2,
+     "streuung_der_spieltage": 253.7,
+     "anteil_vom_ideal": 0.395,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.67
+    },
+    "Teuerste_Spieler": {
+     "mittel": 865.2,
+     "streuung_der_spieltage": 312.2,
+     "anteil_vom_ideal": 0.415,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.67
+    },
+    "Zufall": {
+     "mittel": 332.9,
+     "streuung_der_spieltage": 85.1,
+     "anteil_vom_ideal": 0.16,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2086.3,
+     "streuung_der_spieltage": 178.4,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 80%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 177.4,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1163.1,
+     "streuung_der_spieltage": 322.4,
+     "anteil_vom_ideal": 0.554,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Ausgewogen": {
+     "mittel": 1144.9,
+     "streuung_der_spieltage": 307.3,
+     "anteil_vom_ideal": 0.545,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.33,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 232.4,
+      "standardfehler": 106.4,
+      "spieltage_besser": 7
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 168.7,
+      "standardfehler": 67.3,
+      "spieltage_besser": 6
+     }
+    },
+    "Mutig": {
+     "mittel": 1128.3,
+     "streuung_der_spieltage": 317.8,
+     "anteil_vom_ideal": 0.537,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Sehr_mutig": {
+     "mittel": 1086.4,
+     "streuung_der_spieltage": 337.2,
+     "anteil_vom_ideal": 0.517,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1255.8,
+     "streuung_der_spieltage": 271.9,
+     "anteil_vom_ideal": 0.598,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 343.3,
+      "standardfehler": 97.0,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 279.6,
+      "standardfehler": 67.9,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 976.2,
+     "streuung_der_spieltage": 276.3,
+     "anteil_vom_ideal": 0.465,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.89
+    },
+    "Teuerste_Spieler": {
+     "mittel": 912.4,
+     "streuung_der_spieltage": 305.9,
+     "anteil_vom_ideal": 0.435,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.56
+    },
+    "Zufall": {
+     "mittel": 346.6,
+     "streuung_der_spieltage": 91.9,
+     "anteil_vom_ideal": 0.165,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2099.7,
+     "streuung_der_spieltage": 186.6,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 100%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 221.7,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1146.6,
+     "streuung_der_spieltage": 282.9,
+     "anteil_vom_ideal": 0.546,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Ausgewogen": {
+     "mittel": 1160.6,
+     "streuung_der_spieltage": 257.9,
+     "anteil_vom_ideal": 0.553,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.22,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 108.0,
+      "standardfehler": 112.1,
+      "spieltage_besser": 4
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 102.4,
+      "standardfehler": 56.3,
+      "spieltage_besser": 7
+     }
+    },
+    "Mutig": {
+     "mittel": 1131.6,
+     "streuung_der_spieltage": 260.2,
+     "anteil_vom_ideal": 0.539,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Sehr_mutig": {
+     "mittel": 1088.0,
+     "streuung_der_spieltage": 305.9,
+     "anteil_vom_ideal": 0.518,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1234.8,
+     "streuung_der_spieltage": 238.9,
+     "anteil_vom_ideal": 0.588,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 182.2,
+      "standardfehler": 98.0,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 176.7,
+      "standardfehler": 74.2,
+      "spieltage_besser": 7
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1058.1,
+     "streuung_der_spieltage": 278.0,
+     "anteil_vom_ideal": 0.504,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1052.6,
+     "streuung_der_spieltage": 321.9,
+     "anteil_vom_ideal": 0.501,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Zufall": {
+     "mittel": 388.3,
+     "streuung_der_spieltage": 77.2,
+     "anteil_vom_ideal": 0.185,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2099.7,
+     "streuung_der_spieltage": 186.6,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 60%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 265.7,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1289.0,
+     "streuung_der_spieltage": 281.4,
+     "anteil_vom_ideal": 0.439,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Ausgewogen": {
+     "mittel": 1337.6,
+     "streuung_der_spieltage": 230.4,
+     "anteil_vom_ideal": 0.456,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.22,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 302.0,
+      "standardfehler": 118.0,
+      "spieltage_besser": 7
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 213.7,
+      "standardfehler": 102.7,
+      "spieltage_besser": 7
+     }
+    },
+    "Mutig": {
+     "mittel": 1224.8,
+     "streuung_der_spieltage": 249.6,
+     "anteil_vom_ideal": 0.417,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Sehr_mutig": {
+     "mittel": 1247.1,
+     "streuung_der_spieltage": 247.3,
+     "anteil_vom_ideal": 0.425,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1631.1,
+     "streuung_der_spieltage": 189.8,
+     "anteil_vom_ideal": 0.556,
+     "spitzentage_ueber_115_prozent": 0.78,
+     "schlechte_tage_unter_85_prozent": 0.0,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 595.6,
+      "standardfehler": 130.8,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 507.2,
+      "standardfehler": 91.0,
+      "spieltage_besser": 8
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1123.9,
+     "streuung_der_spieltage": 162.8,
+     "anteil_vom_ideal": 0.383,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 0.56
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1035.6,
+     "streuung_der_spieltage": 309.0,
+     "anteil_vom_ideal": 0.353,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.78
+    },
+    "Zufall": {
+     "mittel": 583.4,
+     "streuung_der_spieltage": 201.5,
+     "anteil_vom_ideal": 0.199,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2934.0,
+     "streuung_der_spieltage": 220.1,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 80%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 354.2,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1498.0,
+     "streuung_der_spieltage": 297.1,
+     "anteil_vom_ideal": 0.508,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Ausgewogen": {
+     "mittel": 1483.4,
+     "streuung_der_spieltage": 259.3,
+     "anteil_vom_ideal": 0.503,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 53.7,
+      "standardfehler": 87.9,
+      "spieltage_besser": 5
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 147.0,
+      "standardfehler": 74.7,
+      "spieltage_besser": 6
+     }
+    },
+    "Mutig": {
+     "mittel": 1550.9,
+     "streuung_der_spieltage": 279.1,
+     "anteil_vom_ideal": 0.526,
+     "spitzentage_ueber_115_prozent": 0.33,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Sehr_mutig": {
+     "mittel": 1569.9,
+     "streuung_der_spieltage": 246.5,
+     "anteil_vom_ideal": 0.532,
+     "spitzentage_ueber_115_prozent": 0.33,
+     "schlechte_tage_unter_85_prozent": 0.11
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1704.6,
+     "streuung_der_spieltage": 226.5,
+     "anteil_vom_ideal": 0.578,
+     "spitzentage_ueber_115_prozent": 0.56,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 274.8,
+      "standardfehler": 102.0,
+      "spieltage_besser": 8
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 368.1,
+      "standardfehler": 120.5,
+      "spieltage_besser": 7
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1336.4,
+     "streuung_der_spieltage": 373.7,
+     "anteil_vom_ideal": 0.453,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.44
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1429.8,
+     "streuung_der_spieltage": 305.5,
+     "anteil_vom_ideal": 0.485,
+     "spitzentage_ueber_115_prozent": 0.11,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Zufall": {
+     "mittel": 604.8,
+     "streuung_der_spieltage": 138.7,
+     "anteil_vom_ideal": 0.205,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2949.3,
+     "streuung_der_spieltage": 222.2,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 100%": {
+   "spieltage": 9,
+   "mittleres_budget_mio": 442.8,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1582.3,
+     "streuung_der_spieltage": 289.3,
+     "anteil_vom_ideal": 0.537,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.11
+    },
+    "Ausgewogen": {
+     "mittel": 1598.9,
+     "streuung_der_spieltage": 316.4,
+     "anteil_vom_ideal": 0.542,
+     "spitzentage_ueber_115_prozent": 0.33,
+     "schlechte_tage_unter_85_prozent": 0.22,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": -43.9,
+      "standardfehler": 75.1,
+      "spieltage_besser": 2
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 25.8,
+      "standardfehler": 62.0,
+      "spieltage_besser": 4
+     }
+    },
+    "Mutig": {
+     "mittel": 1623.8,
+     "streuung_der_spieltage": 338.1,
+     "anteil_vom_ideal": 0.551,
+     "spitzentage_ueber_115_prozent": 0.33,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Sehr_mutig": {
+     "mittel": 1641.8,
+     "streuung_der_spieltage": 321.6,
+     "anteil_vom_ideal": 0.557,
+     "spitzentage_ueber_115_prozent": 0.33,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1736.6,
+     "streuung_der_spieltage": 282.0,
+     "anteil_vom_ideal": 0.589,
+     "spitzentage_ueber_115_prozent": 0.44,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 93.8,
+      "standardfehler": 70.5,
+      "spieltage_besser": 6
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 163.4,
+      "standardfehler": 77.0,
+      "spieltage_besser": 6
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1573.1,
+     "streuung_der_spieltage": 298.0,
+     "anteil_vom_ideal": 0.533,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.33
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1642.8,
+     "streuung_der_spieltage": 278.3,
+     "anteil_vom_ideal": 0.557,
+     "spitzentage_ueber_115_prozent": 0.22,
+     "schlechte_tage_unter_85_prozent": 0.22
+    },
+    "Zufall": {
+     "mittel": 716.7,
+     "streuung_der_spieltage": 121.2,
+     "anteil_vom_ideal": 0.243,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2949.3,
+     "streuung_der_spieltage": 222.2,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  }
+ },
+ "beispiel_teams_letzter_kontrollspieltag": {
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen": {
+   "Sicher": {
+    "kapitaen": "8329",
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "2854",
+      "pos": 4,
+      "preis_mio": 15.5,
+      "erwartet": 101,
+      "streuung": 62,
+      "echt": 12
+     }
+    ]
+   },
+   "Ausgewogen": {
+    "kapitaen": "8329",
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "2854",
+      "pos": 4,
+      "preis_mio": 15.5,
+      "erwartet": 101,
+      "streuung": 62,
+      "echt": 12
+     }
+    ]
+   },
+   "Mutig": {
+    "kapitaen": "8329",
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "2854",
+      "pos": 4,
+      "preis_mio": 15.5,
+      "erwartet": 101,
+      "streuung": 62,
+      "echt": 12
+     }
+    ]
+   },
+   "Sehr_mutig": {
+    "kapitaen": "8329",
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "2854",
+      "pos": 4,
+      "preis_mio": 15.5,
+      "erwartet": 101,
+      "streuung": 62,
+      "echt": 12
+     }
+    ]
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein": {
+   "Sicher": {
+    "kapitaen": null,
+    "spieler": [
+     {
+      "id": "11162",
+      "pos": 3,
+      "preis_mio": 14.5,
+      "erwartet": 122,
+      "streuung": 47,
+      "echt": 82
+     },
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "1685",
+      "pos": 3,
+      "preis_mio": 60.1,
+      "erwartet": 177,
+      "streuung": 63,
+      "echt": 277
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "1704",
+      "pos": 2,
+      "preis_mio": 36.5,
+      "erwartet": 146,
+      "streuung": 44,
+      "echt": 99
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "2714",
+      "pos": 4,
+      "preis_mio": 22.3,
+      "erwartet": 111,
+      "streuung": 60,
+      "echt": 105
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "49",
+      "pos": 2,
+      "preis_mio": 28.7,
+      "erwartet": 142,
+      "streuung": 48,
+      "echt": 168
+     },
+     {
+      "id": "7158",
+      "pos": 4,
+      "preis_mio": 28.8,
+      "erwartet": 119,
+      "streuung": 63,
+      "echt": 96
+     }
+    ]
+   },
+   "Ausgewogen": {
+    "kapitaen": null,
+    "spieler": [
+     {
+      "id": "11162",
+      "pos": 3,
+      "preis_mio": 14.5,
+      "erwartet": 122,
+      "streuung": 47,
+      "echt": 82
+     },
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "2373",
+      "pos": 2,
+      "preis_mio": 21.0,
+      "erwartet": 133,
+      "streuung": 51,
+      "echt": 118
+     },
+     {
+      "id": "6080",
+      "pos": 3,
+      "preis_mio": 37.4,
+      "erwartet": 139,
+      "streuung": 57,
+      "echt": 155
+     },
+     {
+      "id": "7226",
+      "pos": 4,
+      "preis_mio": 65.6,
+      "erwartet": 166,
+      "streuung": 86,
+      "echt": 276
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "49",
+      "pos": 2,
+      "preis_mio": 28.7,
+      "erwartet": 142,
+      "streuung": 48,
+      "echt": 168
+     },
+     {
+      "id": "7158",
+      "pos": 4,
+      "preis_mio": 28.8,
+      "erwartet": 119,
+      "streuung": 63,
+      "echt": 96
+     }
+    ]
+   },
+   "Mutig": {
+    "kapitaen": null,
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "2373",
+      "pos": 2,
+      "preis_mio": 21.0,
+      "erwartet": 133,
+      "streuung": 51,
+      "echt": 118
+     },
+     {
+      "id": "7226",
+      "pos": 4,
+      "preis_mio": 65.6,
+      "erwartet": 166,
+      "streuung": 86,
+      "echt": 276
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "9507",
+      "pos": 3,
+      "preis_mio": 31.2,
+      "erwartet": 128,
+      "streuung": 68,
+      "echt": 113
+     },
+     {
+      "id": "49",
+      "pos": 2,
+      "preis_mio": 28.7,
+      "erwartet": 142,
+      "streuung": 48,
+      "echt": 168
+     },
+     {
+      "id": "2172",
+      "pos": 3,
+      "preis_mio": 20.6,
+      "erwartet": 124,
+      "streuung": 56,
+      "echt": 96
+     },
+     {
+      "id": "7158",
+      "pos": 4,
+      "preis_mio": 28.8,
+      "erwartet": 119,
+      "streuung": 63,
+      "echt": 96
+     }
+    ]
+   },
+   "Sehr_mutig": {
+    "kapitaen": null,
+    "spieler": [
+     {
+      "id": "11631",
+      "pos": 3,
+      "preis_mio": 17.1,
+      "erwartet": 129,
+      "streuung": 53,
+      "echt": 127
+     },
+     {
+      "id": "2373",
+      "pos": 2,
+      "preis_mio": 21.0,
+      "erwartet": 133,
+      "streuung": 51,
+      "echt": 118
+     },
+     {
+      "id": "2038",
+      "pos": 2,
+      "preis_mio": 24.2,
+      "erwartet": 127,
+      "streuung": 55,
+      "echt": 117
+     },
+     {
+      "id": "7226",
+      "pos": 4,
+      "preis_mio": 65.6,
+      "erwartet": 166,
+      "streuung": 86,
+      "echt": 276
+     },
+     {
+      "id": "8329",
+      "pos": 3,
+      "preis_mio": 65.4,
+      "erwartet": 210,
+      "streuung": 89,
+      "echt": 241
+     },
+     {
+      "id": "2977",
+      "pos": 1,
+      "preis_mio": 16.0,
+      "erwartet": 117,
+      "streuung": 52,
+      "echt": 25
+     },
+     {
+      "id": "2383",
+      "pos": 2,
+      "preis_mio": 30.9,
+      "erwartet": 157,
+      "streuung": 49,
+      "echt": 132
+     },
+     {
+      "id": "1246",
+      "pos": 2,
+      "preis_mio": 30.5,
+      "erwartet": 147,
+      "streuung": 45,
+      "echt": 73
+     },
+     {
+      "id": "9507",
+      "pos": 3,
+      "preis_mio": 31.2,
+      "erwartet": 128,
+      "streuung": 68,
+      "echt": 113
+     },
+     {
+      "id": "2746",
+      "pos": 4,
+      "preis_mio": 32.6,
+      "erwartet": 120,
+      "streuung": 71,
+      "echt": 178
+     },
+     {
+      "id": "2172",
+      "pos": 3,
+      "preis_mio": 20.6,
+      "erwartet": 124,
+      "streuung": 56,
+      "echt": 96
+     }
+    ]
+   }
+  }
+ },
+ "lernsaison_2025_26_ab_spieltag_16": {
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 60%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 133.1,
+   "strategien": {
+    "Sicher": {
+     "mittel": 715.5,
+     "streuung_der_spieltage": 287.2,
+     "anteil_vom_ideal": 0.395,
+     "spitzentage_ueber_115_prozent": 0.42,
+     "schlechte_tage_unter_85_prozent": 0.42
+    },
+    "Ausgewogen": {
+     "mittel": 718.9,
+     "streuung_der_spieltage": 326.2,
+     "anteil_vom_ideal": 0.397,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.53,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 72.3,
+      "standardfehler": 103.3,
+      "spieltage_besser": 12
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 18.9,
+      "standardfehler": 62.9,
+      "spieltage_besser": 10
+     }
+    },
+    "Mutig": {
+     "mittel": 718.8,
+     "streuung_der_spieltage": 336.0,
+     "anteil_vom_ideal": 0.397,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.53
+    },
+    "Sehr_mutig": {
+     "mittel": 720.5,
+     "streuung_der_spieltage": 299.0,
+     "anteil_vom_ideal": 0.398,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 946.1,
+     "streuung_der_spieltage": 246.6,
+     "anteil_vom_ideal": 0.522,
+     "spitzentage_ueber_115_prozent": 0.68,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 299.5,
+      "standardfehler": 72.3,
+      "spieltage_besser": 15
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 246.1,
+      "standardfehler": 92.0,
+      "spieltage_besser": 15
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 700.1,
+     "streuung_der_spieltage": 314.1,
+     "anteil_vom_ideal": 0.386,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.58
+    },
+    "Teuerste_Spieler": {
+     "mittel": 646.6,
+     "streuung_der_spieltage": 276.6,
+     "anteil_vom_ideal": 0.357,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.42
+    },
+    "Zufall": {
+     "mittel": 325.3,
+     "streuung_der_spieltage": 93.1,
+     "anteil_vom_ideal": 0.18,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1811.3,
+     "streuung_der_spieltage": 216.8,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 80%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 177.4,
+   "strategien": {
+    "Sicher": {
+     "mittel": 891.5,
+     "streuung_der_spieltage": 319.3,
+     "anteil_vom_ideal": 0.485,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.37
+    },
+    "Ausgewogen": {
+     "mittel": 882.8,
+     "streuung_der_spieltage": 312.9,
+     "anteil_vom_ideal": 0.48,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.42,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 87.9,
+      "standardfehler": 92.0,
+      "spieltage_besser": 12
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 69.3,
+      "standardfehler": 64.9,
+      "spieltage_besser": 10
+     }
+    },
+    "Mutig": {
+     "mittel": 839.3,
+     "streuung_der_spieltage": 343.9,
+     "anteil_vom_ideal": 0.457,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Sehr_mutig": {
+     "mittel": 838.7,
+     "streuung_der_spieltage": 363.9,
+     "anteil_vom_ideal": 0.456,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.58
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1023.9,
+     "streuung_der_spieltage": 261.2,
+     "anteil_vom_ideal": 0.557,
+     "spitzentage_ueber_115_prozent": 0.42,
+     "schlechte_tage_unter_85_prozent": 0.16,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 229.0,
+      "standardfehler": 71.3,
+      "spieltage_besser": 15
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 210.4,
+      "standardfehler": 112.6,
+      "spieltage_besser": 11
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 813.5,
+     "streuung_der_spieltage": 389.7,
+     "anteil_vom_ideal": 0.443,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Teuerste_Spieler": {
+     "mittel": 794.9,
+     "streuung_der_spieltage": 243.3,
+     "anteil_vom_ideal": 0.433,
+     "spitzentage_ueber_115_prozent": 0.16,
+     "schlechte_tage_unter_85_prozent": 0.37
+    },
+    "Zufall": {
+     "mittel": 335.2,
+     "streuung_der_spieltage": 73.0,
+     "anteil_vom_ideal": 0.182,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1837.7,
+     "streuung_der_spieltage": 223.9,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "6_Spieler_2-2-1_1_je_Verein_Kapitaen | Budget 100%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 221.8,
+   "strategien": {
+    "Sicher": {
+     "mittel": 991.1,
+     "streuung_der_spieltage": 378.1,
+     "anteil_vom_ideal": 0.539,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Ausgewogen": {
+     "mittel": 991.4,
+     "streuung_der_spieltage": 355.5,
+     "anteil_vom_ideal": 0.539,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.42,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 42.8,
+      "standardfehler": 87.3,
+      "spieltage_besser": 10
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 24.6,
+      "standardfehler": 49.6,
+      "spieltage_besser": 9
+     }
+    },
+    "Mutig": {
+     "mittel": 934.1,
+     "streuung_der_spieltage": 356.4,
+     "anteil_vom_ideal": 0.508,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Sehr_mutig": {
+     "mittel": 921.2,
+     "streuung_der_spieltage": 356.2,
+     "anteil_vom_ideal": 0.501,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.53
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1074.3,
+     "streuung_der_spieltage": 288.9,
+     "anteil_vom_ideal": 0.585,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.21,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 125.7,
+      "standardfehler": 69.5,
+      "spieltage_besser": 13
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 107.5,
+      "standardfehler": 79.4,
+      "spieltage_besser": 11
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 966.8,
+     "streuung_der_spieltage": 325.8,
+     "anteil_vom_ideal": 0.526,
+     "spitzentage_ueber_115_prozent": 0.42,
+     "schlechte_tage_unter_85_prozent": 0.53
+    },
+    "Teuerste_Spieler": {
+     "mittel": 948.6,
+     "streuung_der_spieltage": 251.2,
+     "anteil_vom_ideal": 0.516,
+     "spitzentage_ueber_115_prozent": 0.16,
+     "schlechte_tage_unter_85_prozent": 0.32
+    },
+    "Zufall": {
+     "mittel": 308.6,
+     "streuung_der_spieltage": 79.5,
+     "anteil_vom_ideal": 0.168,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 1837.7,
+     "streuung_der_spieltage": 223.9,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 60%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 266.1,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1191.7,
+     "streuung_der_spieltage": 239.2,
+     "anteil_vom_ideal": 0.464,
+     "spitzentage_ueber_115_prozent": 0.21,
+     "schlechte_tage_unter_85_prozent": 0.21
+    },
+    "Ausgewogen": {
+     "mittel": 1194.1,
+     "streuung_der_spieltage": 216.7,
+     "anteil_vom_ideal": 0.465,
+     "spitzentage_ueber_115_prozent": 0.21,
+     "schlechte_tage_unter_85_prozent": 0.16,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 263.9,
+      "standardfehler": 71.2,
+      "spieltage_besser": 16
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 60.1,
+      "standardfehler": 60.3,
+      "spieltage_besser": 13
+     }
+    },
+    "Mutig": {
+     "mittel": 1184.3,
+     "streuung_der_spieltage": 209.9,
+     "anteil_vom_ideal": 0.461,
+     "spitzentage_ueber_115_prozent": 0.21,
+     "schlechte_tage_unter_85_prozent": 0.05
+    },
+    "Sehr_mutig": {
+     "mittel": 1178.8,
+     "streuung_der_spieltage": 232.1,
+     "anteil_vom_ideal": 0.459,
+     "spitzentage_ueber_115_prozent": 0.21,
+     "schlechte_tage_unter_85_prozent": 0.21
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1438.5,
+     "streuung_der_spieltage": 241.8,
+     "anteil_vom_ideal": 0.56,
+     "spitzentage_ueber_115_prozent": 0.47,
+     "schlechte_tage_unter_85_prozent": 0.05,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 508.4,
+      "standardfehler": 59.5,
+      "spieltage_besser": 18
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 304.5,
+      "standardfehler": 87.0,
+      "spieltage_besser": 15
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1134.0,
+     "streuung_der_spieltage": 305.5,
+     "anteil_vom_ideal": 0.441,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.42
+    },
+    "Teuerste_Spieler": {
+     "mittel": 930.2,
+     "streuung_der_spieltage": 252.1,
+     "anteil_vom_ideal": 0.362,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 0.68
+    },
+    "Zufall": {
+     "mittel": 547.5,
+     "streuung_der_spieltage": 132.5,
+     "anteil_vom_ideal": 0.213,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2569.3,
+     "streuung_der_spieltage": 274.9,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 80%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 354.8,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1373.3,
+     "streuung_der_spieltage": 293.2,
+     "anteil_vom_ideal": 0.532,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.26
+    },
+    "Ausgewogen": {
+     "mittel": 1384.9,
+     "streuung_der_spieltage": 324.7,
+     "anteil_vom_ideal": 0.536,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.21,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 117.1,
+      "standardfehler": 84.8,
+      "spieltage_besser": 12
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 54.1,
+      "standardfehler": 49.5,
+      "spieltage_besser": 11
+     }
+    },
+    "Mutig": {
+     "mittel": 1356.7,
+     "streuung_der_spieltage": 311.0,
+     "anteil_vom_ideal": 0.525,
+     "spitzentage_ueber_115_prozent": 0.32,
+     "schlechte_tage_unter_85_prozent": 0.26
+    },
+    "Sehr_mutig": {
+     "mittel": 1361.4,
+     "streuung_der_spieltage": 319.8,
+     "anteil_vom_ideal": 0.527,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.21
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1524.1,
+     "streuung_der_spieltage": 260.9,
+     "anteil_vom_ideal": 0.59,
+     "spitzentage_ueber_115_prozent": 0.42,
+     "schlechte_tage_unter_85_prozent": 0.16,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 256.3,
+      "standardfehler": 43.6,
+      "spieltage_besser": 17
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 193.3,
+      "standardfehler": 72.8,
+      "spieltage_besser": 15
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1330.8,
+     "streuung_der_spieltage": 276.9,
+     "anteil_vom_ideal": 0.515,
+     "spitzentage_ueber_115_prozent": 0.21,
+     "schlechte_tage_unter_85_prozent": 0.32
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1267.8,
+     "streuung_der_spieltage": 301.6,
+     "anteil_vom_ideal": 0.491,
+     "spitzentage_ueber_115_prozent": 0.16,
+     "schlechte_tage_unter_85_prozent": 0.47
+    },
+    "Zufall": {
+     "mittel": 580.5,
+     "streuung_der_spieltage": 153.6,
+     "anteil_vom_ideal": 0.225,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2581.9,
+     "streuung_der_spieltage": 282.0,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  },
+  "11_Spieler_4-4-2_3_je_Verein | Budget 100%": {
+   "spieltage": 19,
+   "mittleres_budget_mio": 443.5,
+   "strategien": {
+    "Sicher": {
+     "mittel": 1450.1,
+     "streuung_der_spieltage": 309.0,
+     "anteil_vom_ideal": 0.562,
+     "spitzentage_ueber_115_prozent": 0.37,
+     "schlechte_tage_unter_85_prozent": 0.21
+    },
+    "Ausgewogen": {
+     "mittel": 1456.0,
+     "streuung_der_spieltage": 304.1,
+     "anteil_vom_ideal": 0.564,
+     "spitzentage_ueber_115_prozent": 0.37,
+     "schlechte_tage_unter_85_prozent": 0.21,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 5.1,
+      "standardfehler": 46.4,
+      "spieltage_besser": 9
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 96.2,
+      "standardfehler": 51.3,
+      "spieltage_besser": 12
+     }
+    },
+    "Mutig": {
+     "mittel": 1405.7,
+     "streuung_der_spieltage": 328.2,
+     "anteil_vom_ideal": 0.544,
+     "spitzentage_ueber_115_prozent": 0.37,
+     "schlechte_tage_unter_85_prozent": 0.32
+    },
+    "Sehr_mutig": {
+     "mittel": 1395.6,
+     "streuung_der_spieltage": 333.6,
+     "anteil_vom_ideal": 0.54,
+     "spitzentage_ueber_115_prozent": 0.37,
+     "schlechte_tage_unter_85_prozent": 0.26
+    },
+    "Ausgewogen_Startelf_bekannt": {
+     "mittel": 1585.3,
+     "streuung_der_spieltage": 301.5,
+     "anteil_vom_ideal": 0.614,
+     "spitzentage_ueber_115_prozent": 0.42,
+     "schlechte_tage_unter_85_prozent": 0.11,
+     "gegen_Teuerste_Spieler": {
+      "mittlerer_vorsprung": 134.3,
+      "standardfehler": 44.7,
+      "spieltage_besser": 16
+     },
+     "gegen_Messlatte_Stufe1": {
+      "mittlerer_vorsprung": 225.5,
+      "standardfehler": 78.0,
+      "spieltage_besser": 14
+     }
+    },
+    "Messlatte_Stufe1": {
+     "mittel": 1359.8,
+     "streuung_der_spieltage": 336.9,
+     "anteil_vom_ideal": 0.527,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.32
+    },
+    "Teuerste_Spieler": {
+     "mittel": 1450.9,
+     "streuung_der_spieltage": 320.2,
+     "anteil_vom_ideal": 0.562,
+     "spitzentage_ueber_115_prozent": 0.26,
+     "schlechte_tage_unter_85_prozent": 0.32
+    },
+    "Zufall": {
+     "mittel": 564.4,
+     "streuung_der_spieltage": 105.1,
+     "anteil_vom_ideal": 0.219,
+     "spitzentage_ueber_115_prozent": 0.0,
+     "schlechte_tage_unter_85_prozent": 1.0
+    },
+    "Ideal_im_Nachhinein": {
+     "mittel": 2582.5,
+     "streuung_der_spieltage": 282.3,
+     "anteil_vom_ideal": 1.0,
+     "spitzentage_ueber_115_prozent": 1.0,
+     "schlechte_tage_unter_85_prozent": 0.0
+    }
+   }
+  }
+ },
+ "regeln_standard": {
+  "anzahl": 6,
+  "formation": [
+   2,
+   2,
+   1
+  ],
+  "max_verein": 1,
+  "budget": 200000000.0,
+  "kapitaen": true
+ }
+}
