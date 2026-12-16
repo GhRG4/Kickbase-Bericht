@@ -1,0 +1,41 @@
+{
+ "anytime_markt_id": "10730",
+ "spiele_mit_torschuetzenquoten": 117,
+ "ids_gesamt": 502,
+ "ids_noch_ohne_namen_vorher": 502,
+ "namen_geholt_nun_gesamt": 0,
+ "verwendete_adresse": null,
+ "abrufe": [
+  [
+   "/v4/players",
+   100,
+   400
+  ],
+  [
+   "/en/players",
+   100,
+   404
+  ],
+  [
+   "/v4/players",
+   10,
+   400
+  ],
+  [
+   "/en/players",
+   10,
+   404
+  ]
+ ],
+ "zuordnung": {
+  "spieler_quoten_gesamt": 5334,
+  "zugeordnet": 0,
+  "ohne_name": 5334,
+  "ohne_treffer": 0,
+  "beispiele_treffer": [],
+  "beispiele_ohne_treffer": []
+ },
+ "tor_chance_pruefung": {
+  "einsaetze": 0
+ }
+}
