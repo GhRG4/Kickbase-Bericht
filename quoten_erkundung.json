@@ -1,0 +1,576 @@
+{
+ "quoten_dateien": 117,
+ "ohne_quoten": 0,
+ "spiele_mit_spielermaerkten": 117,
+ "buecher": {
+  "bet365": 117,
+  "pinnacle": 117
+ },
+ "anzahl_spielermaerkte": 42,
+ "spielermaerkte_top_40": [
+  {
+   "buch": "bet365",
+   "markt_id": "102732",
+   "name": "Player To Be Carded (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 108,
+   "spieler_je_spiel_mittel": 49.9,
+   "ausgaenge": [
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 4.75
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10730",
+   "name": "Anytime Goal Scorer",
+   "linie": 0.0,
+   "spiele": 117,
+   "spieler_je_spiel_mittel": 45.6,
+   "ausgaenge": [
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 5.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10731",
+   "name": "First Goal Scorer",
+   "linie": 0.0,
+   "spiele": 115,
+   "spieler_je_spiel_mittel": 46.3,
+   "ausgaenge": [
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 15.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10732",
+   "name": "Last Goal Scorer",
+   "linie": 0.0,
+   "spiele": 115,
+   "spieler_je_spiel_mittel": 46.3,
+   "ausgaenge": [
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 15.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102700",
+   "name": "Player Fouls Committed (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 111,
+   "spieler_je_spiel_mittel": 39.8,
+   "ausgaenge": [
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 2.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10733",
+   "name": "Player Goals (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 91,
+   "spieler_je_spiel_mittel": 45.7,
+   "ausgaenge": [
+    "2+",
+    "3+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 81.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10743",
+   "name": "Player Shots (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 81,
+   "spieler_je_spiel_mittel": 45.7,
+   "ausgaenge": [
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+",
+    "9+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 4.5
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10753",
+   "name": "Player Shots On Goal (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 79,
+   "spieler_je_spiel_mittel": 45.7,
+   "ausgaenge": [
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 6.5
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "10738",
+   "name": "Player Assists (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 81,
+   "spieler_je_spiel_mittel": 41.7,
+   "ausgaenge": [
+    "1+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 7.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102638",
+   "name": "Player Tackles (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 75,
+   "spieler_je_spiel_mittel": 44.6,
+   "ausgaenge": [
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 2.25
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102598",
+   "name": "Over Under Player Assists (incl. overtime)",
+   "linie": 0.5,
+   "spiele": 74,
+   "spieler_je_spiel_mittel": 19.2,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 7.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102606",
+   "name": "Over Under Player Shots (incl. overtime)",
+   "linie": 0.5,
+   "spiele": 73,
+   "spieler_je_spiel_mittel": 19.3,
+   "ausgaenge": [
+    "Over",
+    "Under"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108305",
+   "name": "First Player To Be Carded (incl. overtime)",
+   "linie": 0.0,
+   "spiele": 25,
+   "spieler_je_spiel_mittel": 50.4,
+   "ausgaenge": [
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 17.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102624",
+   "name": "Over Under Player Shots On Goal (incl. overtime)",
+   "linie": 0.5,
+   "spiele": 73,
+   "spieler_je_spiel_mittel": 17.2,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 3.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108688",
+   "name": "Over Under Player Goals Full Time",
+   "linie": 1.5,
+   "spiele": 26,
+   "spieler_je_spiel_mittel": 47.7,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 51.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108692",
+   "name": "Over Under Player Goals Full Time",
+   "linie": 2.5,
+   "spiele": 26,
+   "spieler_je_spiel_mittel": 47.7,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 201.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108920",
+   "name": "Over Under Player Shots First Half",
+   "linie": 0.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 46.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.77
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108924",
+   "name": "Over Under Player Shots First Half",
+   "linie": 1.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 46.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 4.5
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108992",
+   "name": "Over Under Player Shots On Goal First Half",
+   "linie": 0.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 46.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 4.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108928",
+   "name": "Over Under Player Shots First Half",
+   "linie": 2.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 46.1,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 10.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108996",
+   "name": "Over Under Player Shots On Goal First Half",
+   "linie": 1.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 43.7,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 12.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108932",
+   "name": "Over Under Player Shots First Half",
+   "linie": 3.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 32.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 12.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102608",
+   "name": "Over Under Player Shots (incl. overtime)",
+   "linie": 1.5,
+   "spiele": 73,
+   "spieler_je_spiel_mittel": 7.3,
+   "ausgaenge": [
+    "Over",
+    "Under"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "108936",
+   "name": "Over Under Player Shots First Half",
+   "linie": 4.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 20.4,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 15.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "109000",
+   "name": "Over Under Player Shots On Goal First Half",
+   "linie": 2.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 19.4,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 17.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102610",
+   "name": "Over Under Player Shots (incl. overtime)",
+   "linie": 2.5,
+   "spiele": 72,
+   "spieler_je_spiel_mittel": 3.6,
+   "ausgaenge": [
+    "Over",
+    "Under"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102755",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 2.5,
+   "spiele": 110,
+   "spieler_je_spiel_mittel": 1.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.47
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102757",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 3.5,
+   "spiele": 110,
+   "spieler_je_spiel_mittel": 1.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 2.2
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102759",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 4.5,
+   "spiele": 109,
+   "spieler_je_spiel_mittel": 1.9,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 3.75
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102753",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 1.5,
+   "spiele": 108,
+   "spieler_je_spiel_mittel": 1.8,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.14
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102761",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 5.5,
+   "spiele": 103,
+   "spieler_je_spiel_mittel": 1.6,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 6.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102626",
+   "name": "Over Under Player Shots On Goal (incl. overtime)",
+   "linie": 1.5,
+   "spiele": 66,
+   "spieler_je_spiel_mittel": 2.0,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 2.375
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102612",
+   "name": "Over Under Player Shots (incl. overtime)",
+   "linie": 3.5,
+   "spiele": 56,
+   "spieler_je_spiel_mittel": 1.8,
+   "ausgaenge": [
+    "Over",
+    "Under"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "109004",
+   "name": "Over Under Player Shots On Goal First Half",
+   "linie": 3.5,
+   "spiele": 20,
+   "spieler_je_spiel_mittel": 4.4,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 21.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102763",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 6.5,
+   "spiele": 77,
+   "spieler_je_spiel_mittel": 1.1,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 9.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102751",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 0.5,
+   "spiele": 44,
+   "spieler_je_spiel_mittel": 1.0,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.05
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102765",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 7.5,
+   "spiele": 28,
+   "spieler_je_spiel_mittel": 1.0,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 8.0
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102614",
+   "name": "Over Under Player Shots (incl. overtime)",
+   "linie": 4.5,
+   "spiele": 16,
+   "spieler_je_spiel_mittel": 1.2,
+   "ausgaenge": [
+    "Over",
+    "Under"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.0
+  },
+  {
+   "buch": "pinnacle",
+   "markt_id": "10730",
+   "name": "Anytime Goal Scorer",
+   "linie": 0.0,
+   "spiele": 11,
+   "spieler_je_spiel_mittel": 1.5,
+   "ausgaenge": [
+    "No",
+    "Yes"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 1.657
+  },
+  {
+   "buch": "bet365",
+   "markt_id": "102767",
+   "name": "Over Under Player Goalkeeper Saves (incl. overtime)",
+   "linie": 8.5,
+   "spiele": 12,
+   "spieler_je_spiel_mittel": 1.0,
+   "ausgaenge": [
+    "Over"
+   ],
+   "zusatzfelder": [],
+   "preis_median": 11.0
+  }
+ ],
+ "beispiel": {
+  "buch": "bet365",
+  "markt": "10730",
+  "daten": {
+   "spiel": "id1000003572513148",
+   "ausgang": "10730",
+   "spielerkey": "1008301",
+   "werte": {
+    "a": 5.5,
+    "z": 5.0
+   }
+  }
+ }
+}
