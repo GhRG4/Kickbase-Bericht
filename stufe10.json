@@ -1,0 +1,1502 @@
+{
+ "varianten": {
+  "Q_Basis": {
+   "Lern_Spieltag_16_bis_25": {
+    "fehler": 33.109,
+    "fehler_nur_gespielte": 44.23,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1437.8,
+    "elf_anteil_vom_ideal": 0.538
+   },
+   "Lern_Spieltag_26_bis_34": {
+    "fehler": 34.255,
+    "fehler_nur_gespielte": 45.398,
+    "rangtreffer": 0.614,
+    "elf_punkte": 1456.333,
+    "elf_anteil_vom_ideal": 0.53
+   },
+   "Kontrolle_Spieltag_1_bis_5": {
+    "fehler": 40.045,
+    "fehler_nur_gespielte": 51.104,
+    "rangtreffer": 0.554,
+    "elf_punkte": 1791.0,
+    "elf_anteil_vom_ideal": 0.57
+   },
+   "Kontrolle_Spieltag_6_bis_9": {
+    "fehler": 37.886,
+    "fehler_nur_gespielte": 44.509,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1704.0,
+    "elf_anteil_vom_ideal": 0.607
+   }
+  },
+  "Q_plus_Form": {
+   "Lern_Spieltag_16_bis_25": {
+    "fehler": 33.118,
+    "fehler_nur_gespielte": 44.281,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1410.4,
+    "elf_anteil_vom_ideal": 0.528
+   },
+   "Lern_Spieltag_26_bis_34": {
+    "fehler": 34.245,
+    "fehler_nur_gespielte": 45.386,
+    "rangtreffer": 0.614,
+    "elf_punkte": 1424.111,
+    "elf_anteil_vom_ideal": 0.519
+   },
+   "Kontrolle_Spieltag_1_bis_5": {
+    "fehler": 40.115,
+    "fehler_nur_gespielte": 51.124,
+    "rangtreffer": 0.554,
+    "elf_punkte": 1786.8,
+    "elf_anteil_vom_ideal": 0.569
+   },
+   "Kontrolle_Spieltag_6_bis_9": {
+    "fehler": 37.911,
+    "fehler_nur_gespielte": 44.526,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1664.5,
+    "elf_anteil_vom_ideal": 0.594
+   }
+  },
+  "Q_plus_Form_und_Feinform": {
+   "Lern_Spieltag_16_bis_25": {
+    "fehler": 33.162,
+    "fehler_nur_gespielte": 44.325,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1413.6,
+    "elf_anteil_vom_ideal": 0.529
+   },
+   "Lern_Spieltag_26_bis_34": {
+    "fehler": 34.234,
+    "fehler_nur_gespielte": 45.393,
+    "rangtreffer": 0.615,
+    "elf_punkte": 1438.111,
+    "elf_anteil_vom_ideal": 0.524
+   },
+   "Kontrolle_Spieltag_1_bis_5": {
+    "fehler": 40.19,
+    "fehler_nur_gespielte": 51.153,
+    "rangtreffer": 0.555,
+    "elf_punkte": 1682.4,
+    "elf_anteil_vom_ideal": 0.536
+   },
+   "Kontrolle_Spieltag_6_bis_9": {
+    "fehler": 38.012,
+    "fehler_nur_gespielte": 44.579,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1674.75,
+    "elf_anteil_vom_ideal": 0.596
+   }
+  }
+ },
+ "serien_test": {
+  "gesamt": {
+   "x3": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.043,
+    "standardfehler": 0.024,
+    "spieltage": 25
+   },
+   "x5": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.025,
+    "standardfehler": 0.035,
+    "spieltage": 23
+   }
+  },
+  "boden": {
+   "x3": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": 0.077,
+    "standardfehler": 0.037,
+    "spieltage": 25
+   },
+   "x5": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": 0.082,
+    "standardfehler": 0.041,
+    "spieltage": 23
+   }
+  },
+  "angriff": {
+   "x3": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.104,
+    "standardfehler": 0.022,
+    "spieltage": 25
+   },
+   "x5": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.05,
+    "standardfehler": 0.046,
+    "spieltage": 23
+   }
+  },
+  "spielergebnis": {
+   "x3": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.12,
+    "standardfehler": 0.056,
+    "spieltage": 25
+   },
+   "x5": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.25,
+    "standardfehler": 0.079,
+    "spieltage": 23
+   }
+  },
+  "torwart": {
+   "x3": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.083,
+    "standardfehler": 0.138,
+    "spieltage": 25
+   },
+   "x5": {
+    "anteil_der_serie_der_im_naechsten_spiel_bleibt": -0.099,
+    "standardfehler": 0.168,
+    "spieltage": 23
+   }
+  }
+ },
+ "urteil_anzahl_zeitraeume_besser_als_basis_von_4": {
+  "Q_plus_Form": 1,
+  "Q_plus_Form_und_Feinform": 1
+ },
+ "gems": {
+  "Q_Basis": {
+   "kontrolle": {
+    "wenn_er_startet": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -20.3,
+        "standardfehler": 3.3
+       },
+       {
+        "mittel": 5.1,
+        "standardfehler": 4.4
+       },
+       {
+        "mittel": 18.6,
+        "standardfehler": 4.9
+       },
+       {
+        "mittel": 29.3,
+        "standardfehler": 6.3
+       },
+       {
+        "mittel": 45.3,
+        "standardfehler": 6.4
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 48.5,
+       "standardfehler": 8.1
+      },
+      "unterste_10_prozent": {
+       "mittel": -27.9,
+       "standardfehler": 5.6
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 76.4,
+       "standardfehler": 9.7
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.74,
+      "rangkorrelation": 0.345
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 10.2,
+        "standardfehler": 3.7
+       },
+       {
+        "mittel": 16.2,
+        "standardfehler": 4.2
+       },
+       {
+        "mittel": 14.4,
+        "standardfehler": 5.9
+       },
+       {
+        "mittel": 21.9,
+        "standardfehler": 4.1
+       },
+       {
+        "mittel": 14.3,
+        "standardfehler": 4.1
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 11.8,
+       "standardfehler": 3.4
+      },
+      "unterste_10_prozent": {
+       "mittel": 15.1,
+       "standardfehler": 3.6
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -3.3,
+       "standardfehler": 5.1
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.51,
+      "rangkorrelation": 0.009
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 13.4,
+        "standardfehler": 5.7
+       },
+       {
+        "mittel": 16.5,
+        "standardfehler": 4.7
+       },
+       {
+        "mittel": 10.4,
+        "standardfehler": 3.0
+       },
+       {
+        "mittel": 12.8,
+        "standardfehler": 2.4
+       },
+       {
+        "mittel": 24.0,
+        "standardfehler": 5.0
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 30.2,
+       "standardfehler": 5.2
+      },
+      "unterste_10_prozent": {
+       "mittel": 21.3,
+       "standardfehler": 6.9
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 8.8,
+       "standardfehler": 10.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.62,
+      "rangkorrelation": 0.059
+     }
+    },
+    "vor_der_aufstellung": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -25.5,
+        "standardfehler": 3.0
+       },
+       {
+        "mittel": -3.8,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": 2.4,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 8.9,
+        "standardfehler": 3.4
+       },
+       {
+        "mittel": 25.8,
+        "standardfehler": 5.2
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 33.3,
+       "standardfehler": 5.9
+      },
+      "unterste_10_prozent": {
+       "mittel": -32.6,
+       "standardfehler": 3.3
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 65.9,
+       "standardfehler": 8.6
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.61,
+      "rangkorrelation": 0.314
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -12.5,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": -2.7,
+        "standardfehler": 2.5
+       },
+       {
+        "mittel": -1.9,
+        "standardfehler": 6.4
+       },
+       {
+        "mittel": 12.5,
+        "standardfehler": 3.6
+       },
+       {
+        "mittel": 12.3,
+        "standardfehler": 4.0
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 6.3,
+       "standardfehler": 2.7
+      },
+      "unterste_10_prozent": {
+       "mittel": -14.5,
+       "standardfehler": 2.0
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 20.8,
+       "standardfehler": 3.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.42,
+      "rangkorrelation": 0.16
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 3.8,
+        "standardfehler": 4.3
+       },
+       {
+        "mittel": 3.4,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": 3.0,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": -3.4,
+        "standardfehler": 1.8
+       },
+       {
+        "mittel": 0.6,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": -0.4,
+       "standardfehler": 2.1
+      },
+      "unterste_10_prozent": {
+       "mittel": 3.0,
+       "standardfehler": 4.5
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -3.3,
+       "standardfehler": 5.6
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.23,
+      "rangkorrelation": 0.02
+     }
+    },
+    "prognose_gegen_preis": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -13.2,
+        "standardfehler": 3.1
+       },
+       {
+        "mittel": -7.1,
+        "standardfehler": 2.7
+       },
+       {
+        "mittel": 8.6,
+        "standardfehler": 2.3
+       },
+       {
+        "mittel": 2.3,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 9.5,
+        "standardfehler": 2.8
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 7.6,
+       "standardfehler": 2.6
+      },
+      "unterste_10_prozent": {
+       "mittel": -14.0,
+       "standardfehler": 3.8
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 21.6,
+       "standardfehler": 5.8
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.41,
+      "rangkorrelation": 0.175
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -3.0,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": -4.8,
+        "standardfehler": 2.0
+       },
+       {
+        "mittel": 1.4,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 3.9,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 2.4,
+        "standardfehler": 1.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 1.8,
+       "standardfehler": 2.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -7.5,
+       "standardfehler": 5.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 9.2,
+       "standardfehler": 5.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.32,
+      "rangkorrelation": 0.094
+     }
+    },
+    "teams": {
+     "Modell": {
+      "team_spiele": 159,
+      "rangkorrelation": 0.432,
+      "oberstes_fuenftel_ueberperformance": 31.6,
+      "unterstes_fuenftel_ueberperformance": -20.4
+     },
+     "Marktwert_Trend": {
+      "team_spiele": 159,
+      "rangkorrelation": 0.06,
+      "oberstes_fuenftel_ueberperformance": 15.6,
+      "unterstes_fuenftel_ueberperformance": 2.9
+     }
+    }
+   },
+   "lernsaison": {
+    "wenn_er_startet": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -13.8,
+        "standardfehler": 4.6
+       },
+       {
+        "mittel": 4.2,
+        "standardfehler": 2.8
+       },
+       {
+        "mittel": 9.5,
+        "standardfehler": 3.6
+       },
+       {
+        "mittel": 23.5,
+        "standardfehler": 3.6
+       },
+       {
+        "mittel": 32.1,
+        "standardfehler": 3.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 37.9,
+       "standardfehler": 5.3
+      },
+      "unterste_10_prozent": {
+       "mittel": -18.2,
+       "standardfehler": 5.8
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 56.2,
+       "standardfehler": 9.3
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.68,
+      "rangkorrelation": 0.267
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 16.3,
+        "standardfehler": 1.9
+       },
+       {
+        "mittel": 6.0,
+        "standardfehler": 3.2
+       },
+       {
+        "mittel": 9.9,
+        "standardfehler": 3.9
+       },
+       {
+        "mittel": 13.3,
+        "standardfehler": 3.1
+       },
+       {
+        "mittel": 9.1,
+        "standardfehler": 2.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 13.0,
+       "standardfehler": 3.0
+      },
+      "unterste_10_prozent": {
+       "mittel": 21.3,
+       "standardfehler": 3.3
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -8.3,
+       "standardfehler": 4.4
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.51,
+      "rangkorrelation": -0.026
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 10.1,
+        "standardfehler": 4.0
+       },
+       {
+        "mittel": 9.7,
+        "standardfehler": 3.2
+       },
+       {
+        "mittel": 7.7,
+        "standardfehler": 1.3
+       },
+       {
+        "mittel": 11.0,
+        "standardfehler": 2.8
+       },
+       {
+        "mittel": 16.3,
+        "standardfehler": 2.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 17.9,
+       "standardfehler": 4.1
+      },
+      "unterste_10_prozent": {
+       "mittel": 15.0,
+       "standardfehler": 5.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 2.8,
+       "standardfehler": 7.4
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.57,
+      "rangkorrelation": 0.059
+     }
+    },
+    "vor_der_aufstellung": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -15.2,
+        "standardfehler": 1.8
+       },
+       {
+        "mittel": -4.2,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": -2.5,
+        "standardfehler": 0.8
+       },
+       {
+        "mittel": 6.5,
+        "standardfehler": 1.9
+       },
+       {
+        "mittel": 19.5,
+        "standardfehler": 2.4
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 23.8,
+       "standardfehler": 3.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -21.0,
+       "standardfehler": 2.3
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 44.9,
+       "standardfehler": 4.4
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.58,
+      "rangkorrelation": 0.245
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -3.7,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": -2.6,
+        "standardfehler": 1.2
+       },
+       {
+        "mittel": -2.7,
+        "standardfehler": 0.9
+       },
+       {
+        "mittel": 2.6,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 10.3,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 10.9,
+       "standardfehler": 2.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -7.0,
+       "standardfehler": 1.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 17.9,
+       "standardfehler": 3.0
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.46,
+      "rangkorrelation": 0.093
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 7.0,
+        "standardfehler": 2.1
+       },
+       {
+        "mittel": 0.8,
+        "standardfehler": 1.1
+       },
+       {
+        "mittel": -0.6,
+        "standardfehler": 1.2
+       },
+       {
+        "mittel": -1.2,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": -2.1,
+        "standardfehler": 1.1
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": -3.0,
+       "standardfehler": 1.6
+      },
+      "unterste_10_prozent": {
+       "mittel": 8.3,
+       "standardfehler": 3.4
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -11.4,
+       "standardfehler": 3.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.24,
+      "rangkorrelation": -0.015
+     }
+    },
+    "prognose_gegen_preis": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -26.8,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": 0.1,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": 6.2,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": 5.0,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 15.9,
+        "standardfehler": 1.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 17.2,
+       "standardfehler": 3.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -37.7,
+       "standardfehler": 2.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 54.9,
+       "standardfehler": 4.8
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.49,
+      "rangkorrelation": 0.283
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -6.2,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 0.9,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": -1.4,
+        "standardfehler": 2.3
+       },
+       {
+        "mittel": 3.4,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 3.3,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 7.9,
+       "standardfehler": 2.0
+      },
+      "unterste_10_prozent": {
+       "mittel": -12.2,
+       "standardfehler": 4.2
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 20.0,
+       "standardfehler": 5.1
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.43,
+      "rangkorrelation": 0.108
+     }
+    },
+    "teams": {
+     "Modell": {
+      "team_spiele": 330,
+      "rangkorrelation": 0.36,
+      "oberstes_fuenftel_ueberperformance": 20.5,
+      "unterstes_fuenftel_ueberperformance": -11.6
+     },
+     "Marktwert_Trend": {
+      "team_spiele": 330,
+      "rangkorrelation": 0.071,
+      "oberstes_fuenftel_ueberperformance": 7.8,
+      "unterstes_fuenftel_ueberperformance": 6.0
+     }
+    }
+   }
+  },
+  "Q_plus_Form": {
+   "kontrolle": {
+    "wenn_er_startet": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -20.0,
+        "standardfehler": 3.5
+       },
+       {
+        "mittel": 4.9,
+        "standardfehler": 4.6
+       },
+       {
+        "mittel": 20.1,
+        "standardfehler": 3.5
+       },
+       {
+        "mittel": 28.6,
+        "standardfehler": 6.5
+       },
+       {
+        "mittel": 44.5,
+        "standardfehler": 6.0
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 51.8,
+       "standardfehler": 8.5
+      },
+      "unterste_10_prozent": {
+       "mittel": -25.9,
+       "standardfehler": 5.5
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 77.7,
+       "standardfehler": 9.3
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.75,
+      "rangkorrelation": 0.343
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 10.2,
+        "standardfehler": 3.7
+       },
+       {
+        "mittel": 16.2,
+        "standardfehler": 4.2
+       },
+       {
+        "mittel": 14.4,
+        "standardfehler": 5.9
+       },
+       {
+        "mittel": 21.9,
+        "standardfehler": 4.1
+       },
+       {
+        "mittel": 14.3,
+        "standardfehler": 4.1
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 11.8,
+       "standardfehler": 3.4
+      },
+      "unterste_10_prozent": {
+       "mittel": 15.1,
+       "standardfehler": 3.6
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -3.3,
+       "standardfehler": 5.1
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.51,
+      "rangkorrelation": 0.009
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 13.4,
+        "standardfehler": 5.7
+       },
+       {
+        "mittel": 16.5,
+        "standardfehler": 4.7
+       },
+       {
+        "mittel": 10.4,
+        "standardfehler": 3.0
+       },
+       {
+        "mittel": 12.8,
+        "standardfehler": 2.4
+       },
+       {
+        "mittel": 24.0,
+        "standardfehler": 5.0
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 30.2,
+       "standardfehler": 5.2
+      },
+      "unterste_10_prozent": {
+       "mittel": 21.3,
+       "standardfehler": 6.9
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 8.8,
+       "standardfehler": 10.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.62,
+      "rangkorrelation": 0.059
+     }
+    },
+    "vor_der_aufstellung": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -25.3,
+        "standardfehler": 2.7
+       },
+       {
+        "mittel": -4.2,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": 2.0,
+        "standardfehler": 1.1
+       },
+       {
+        "mittel": 9.7,
+        "standardfehler": 3.6
+       },
+       {
+        "mittel": 25.6,
+        "standardfehler": 5.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 34.6,
+       "standardfehler": 5.6
+      },
+      "unterste_10_prozent": {
+       "mittel": -33.2,
+       "standardfehler": 3.6
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 67.8,
+       "standardfehler": 8.3
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.61,
+      "rangkorrelation": 0.312
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -12.5,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": -2.7,
+        "standardfehler": 2.5
+       },
+       {
+        "mittel": -1.9,
+        "standardfehler": 6.4
+       },
+       {
+        "mittel": 12.5,
+        "standardfehler": 3.6
+       },
+       {
+        "mittel": 12.3,
+        "standardfehler": 4.0
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 6.3,
+       "standardfehler": 2.7
+      },
+      "unterste_10_prozent": {
+       "mittel": -14.5,
+       "standardfehler": 2.0
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 20.8,
+       "standardfehler": 3.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.42,
+      "rangkorrelation": 0.16
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 3.8,
+        "standardfehler": 4.3
+       },
+       {
+        "mittel": 3.4,
+        "standardfehler": 2.2
+       },
+       {
+        "mittel": 3.0,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": -3.4,
+        "standardfehler": 1.8
+       },
+       {
+        "mittel": 0.6,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": -0.4,
+       "standardfehler": 2.1
+      },
+      "unterste_10_prozent": {
+       "mittel": 3.0,
+       "standardfehler": 4.5
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -3.3,
+       "standardfehler": 5.6
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.23,
+      "rangkorrelation": 0.02
+     }
+    },
+    "prognose_gegen_preis": {
+     "Modell": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -13.3,
+        "standardfehler": 3.0
+       },
+       {
+        "mittel": -6.8,
+        "standardfehler": 2.7
+       },
+       {
+        "mittel": 8.6,
+        "standardfehler": 2.5
+       },
+       {
+        "mittel": 2.0,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 9.6,
+        "standardfehler": 2.3
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 7.8,
+       "standardfehler": 2.9
+      },
+      "unterste_10_prozent": {
+       "mittel": -13.2,
+       "standardfehler": 3.8
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 21.0,
+       "standardfehler": 5.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.41,
+      "rangkorrelation": 0.174
+     },
+     "Marktwert_Trend": {
+      "spieltage": 9,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -3.0,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": -4.8,
+        "standardfehler": 2.0
+       },
+       {
+        "mittel": 1.4,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 3.9,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 2.4,
+        "standardfehler": 1.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 1.8,
+       "standardfehler": 2.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -7.5,
+       "standardfehler": 5.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 9.2,
+       "standardfehler": 5.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.32,
+      "rangkorrelation": 0.094
+     }
+    },
+    "teams": {
+     "Modell": {
+      "team_spiele": 159,
+      "rangkorrelation": 0.434,
+      "oberstes_fuenftel_ueberperformance": 31.6,
+      "unterstes_fuenftel_ueberperformance": -20.1
+     },
+     "Marktwert_Trend": {
+      "team_spiele": 159,
+      "rangkorrelation": 0.06,
+      "oberstes_fuenftel_ueberperformance": 15.6,
+      "unterstes_fuenftel_ueberperformance": 2.9
+     }
+    }
+   },
+   "lernsaison": {
+    "wenn_er_startet": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -14.1,
+        "standardfehler": 4.4
+       },
+       {
+        "mittel": 4.8,
+        "standardfehler": 2.8
+       },
+       {
+        "mittel": 8.8,
+        "standardfehler": 2.7
+       },
+       {
+        "mittel": 23.1,
+        "standardfehler": 3.3
+       },
+       {
+        "mittel": 32.9,
+        "standardfehler": 3.9
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 37.2,
+       "standardfehler": 4.7
+      },
+      "unterste_10_prozent": {
+       "mittel": -17.8,
+       "standardfehler": 5.6
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 55.1,
+       "standardfehler": 8.7
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.68,
+      "rangkorrelation": 0.269
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 16.3,
+        "standardfehler": 1.9
+       },
+       {
+        "mittel": 6.0,
+        "standardfehler": 3.2
+       },
+       {
+        "mittel": 9.9,
+        "standardfehler": 3.9
+       },
+       {
+        "mittel": 13.3,
+        "standardfehler": 3.1
+       },
+       {
+        "mittel": 9.1,
+        "standardfehler": 2.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 13.0,
+       "standardfehler": 3.0
+      },
+      "unterste_10_prozent": {
+       "mittel": 21.3,
+       "standardfehler": 3.3
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -8.3,
+       "standardfehler": 4.4
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.51,
+      "rangkorrelation": -0.026
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 10.1,
+        "standardfehler": 4.0
+       },
+       {
+        "mittel": 9.7,
+        "standardfehler": 3.2
+       },
+       {
+        "mittel": 7.7,
+        "standardfehler": 1.3
+       },
+       {
+        "mittel": 11.0,
+        "standardfehler": 2.8
+       },
+       {
+        "mittel": 16.3,
+        "standardfehler": 2.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 17.9,
+       "standardfehler": 4.1
+      },
+      "unterste_10_prozent": {
+       "mittel": 15.0,
+       "standardfehler": 5.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 2.8,
+       "standardfehler": 7.4
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.57,
+      "rangkorrelation": 0.059
+     }
+    },
+    "vor_der_aufstellung": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -15.7,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": -3.5,
+        "standardfehler": 1.2
+       },
+       {
+        "mittel": -2.9,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": 6.5,
+        "standardfehler": 1.8
+       },
+       {
+        "mittel": 19.8,
+        "standardfehler": 2.4
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 23.7,
+       "standardfehler": 3.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -21.2,
+       "standardfehler": 2.1
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 44.9,
+       "standardfehler": 4.3
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.58,
+      "rangkorrelation": 0.246
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -3.7,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": -2.6,
+        "standardfehler": 1.2
+       },
+       {
+        "mittel": -2.7,
+        "standardfehler": 0.9
+       },
+       {
+        "mittel": 2.6,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 10.3,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 10.9,
+       "standardfehler": 2.2
+      },
+      "unterste_10_prozent": {
+       "mittel": -7.0,
+       "standardfehler": 1.7
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 17.9,
+       "standardfehler": 3.0
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.46,
+      "rangkorrelation": 0.093
+     },
+     "Regression_zur_Mitte": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": 7.0,
+        "standardfehler": 2.1
+       },
+       {
+        "mittel": 0.8,
+        "standardfehler": 1.1
+       },
+       {
+        "mittel": -0.6,
+        "standardfehler": 1.2
+       },
+       {
+        "mittel": -1.2,
+        "standardfehler": 1.0
+       },
+       {
+        "mittel": -2.1,
+        "standardfehler": 1.1
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": -3.0,
+       "standardfehler": 1.6
+      },
+      "unterste_10_prozent": {
+       "mittel": 8.3,
+       "standardfehler": 3.4
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": -11.4,
+       "standardfehler": 3.9
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.24,
+      "rangkorrelation": -0.015
+     }
+    },
+    "prognose_gegen_preis": {
+     "Modell": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -27.7,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 1.5,
+        "standardfehler": 1.4
+       },
+       {
+        "mittel": 4.9,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 5.8,
+        "standardfehler": 1.6
+       },
+       {
+        "mittel": 15.8,
+        "standardfehler": 1.6
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 16.7,
+       "standardfehler": 3.1
+      },
+      "unterste_10_prozent": {
+       "mittel": -38.0,
+       "standardfehler": 2.4
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 54.7,
+       "standardfehler": 4.5
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.49,
+      "rangkorrelation": 0.281
+     },
+     "Marktwert_Trend": {
+      "spieltage": 19,
+      "fuenftel_von_niedrig_bis_hoch": [
+       {
+        "mittel": -6.2,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 0.9,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": -1.4,
+        "standardfehler": 2.3
+       },
+       {
+        "mittel": 3.4,
+        "standardfehler": 1.7
+       },
+       {
+        "mittel": 3.3,
+        "standardfehler": 1.5
+       }
+      ],
+      "oberste_10_prozent": {
+       "mittel": 7.9,
+       "standardfehler": 2.0
+      },
+      "unterste_10_prozent": {
+       "mittel": -12.2,
+       "standardfehler": 4.2
+      },
+      "differenz_oben_minus_unten": {
+       "mittel": 20.0,
+       "standardfehler": 5.1
+      },
+      "trefferquote_oberste_10_prozent_ueber_schnitt": 0.43,
+      "rangkorrelation": 0.108
+     }
+    },
+    "teams": {
+     "Modell": {
+      "team_spiele": 330,
+      "rangkorrelation": 0.358,
+      "oberstes_fuenftel_ueberperformance": 21.1,
+      "unterstes_fuenftel_ueberperformance": -10.6
+     },
+     "Marktwert_Trend": {
+      "team_spiele": 330,
+      "rangkorrelation": 0.071,
+      "oberstes_fuenftel_ueberperformance": 7.8,
+      "unterstes_fuenftel_ueberperformance": 6.0
+     }
+    }
+   }
+  }
+ }
+}
