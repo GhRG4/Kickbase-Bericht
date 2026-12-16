@@ -1,0 +1,508 @@
+{
+ "fenster": {
+  "Lernsaison_Spieltag_26_bis_34": {
+   "M": {
+    "fehler": 34.477,
+    "fehler_nur_gespielte": 45.699,
+    "rangtreffer": 0.612,
+    "elf_punkte": 1457.0,
+    "elf_anteil_vom_ideal": 0.529
+   },
+   "Q": {
+    "fehler": 34.253,
+    "fehler_nur_gespielte": 45.396,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1424.556,
+    "elf_anteil_vom_ideal": 0.519
+   },
+   "R": {
+    "fehler": 34.418,
+    "fehler_nur_gespielte": 45.641,
+    "rangtreffer": 0.611,
+    "elf_punkte": 1455.444,
+    "elf_anteil_vom_ideal": 0.528
+   },
+   "T": {
+    "fehler": 34.343,
+    "fehler_nur_gespielte": 45.524,
+    "rangtreffer": 0.613,
+    "elf_punkte": 1424.111,
+    "elf_anteil_vom_ideal": 0.517
+   },
+   "fehler_je_position": {
+    "M": {
+     "1": 24.9,
+     "2": 35.3,
+     "3": 37.5,
+     "4": 34.9,
+     "None": 3.8
+    },
+    "Q": {
+     "1": 24.8,
+     "2": 34.9,
+     "3": 37.4,
+     "4": 34.6,
+     "None": 3.6
+    },
+    "R": {
+     "1": 24.6,
+     "2": 35.2,
+     "3": 37.6,
+     "4": 34.7,
+     "None": 3.4
+    },
+    "T": {
+     "1": 24.7,
+     "2": 35.1,
+     "3": 37.5,
+     "4": 34.7,
+     "None": 3.3
+    }
+   },
+   "komponenten": {
+    "Boden": {
+     "mittlere_punkte": 37.2,
+     "streuung": 31.9,
+     "r2_modell": 0.49,
+     "r2_nur_spielerhistorie": 0.265,
+     "rangkorrelation": 0.745
+    },
+    "Angriff": {
+     "mittlere_punkte": 28.1,
+     "streuung": 43.8,
+     "r2_modell": 0.177,
+     "r2_nur_spielerhistorie": 0.13,
+     "rangkorrelation": 0.47
+    },
+    "Spielergebnis": {
+     "mittlere_punkte": 2.6,
+     "streuung": 23.2,
+     "r2_modell": 0.12,
+     "r2_nur_spielerhistorie": 0.062,
+     "rangkorrelation": 0.321
+    },
+    "Torwart": {
+     "mittlere_punkte": 4.7,
+     "streuung": 21.7,
+     "r2_modell": 0.762,
+     "r2_nur_spielerhistorie": 0.763,
+     "rangkorrelation": 0.134
+    }
+   },
+   "risiko": {
+    "rangkorrelation_streuung_und_fehler": 0.292,
+    "mittlerer_fehler_niedrig_mittel_hoch": [
+     31.0,
+     42.7,
+     53.6
+    ],
+    "vorhergesagte_streuung_niedrig_mittel_hoch": [
+     28.4,
+     38.8,
+     50.8
+    ]
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_5": {
+   "M": {
+    "fehler": 40.21,
+    "fehler_nur_gespielte": 51.182,
+    "rangtreffer": 0.559,
+    "elf_punkte": 1763.4,
+    "elf_anteil_vom_ideal": 0.562
+   },
+   "Q": {
+    "fehler": 40.045,
+    "fehler_nur_gespielte": 51.104,
+    "rangtreffer": 0.554,
+    "elf_punkte": 1791.0,
+    "elf_anteil_vom_ideal": 0.57
+   },
+   "R": {
+    "fehler": 40.053,
+    "fehler_nur_gespielte": 50.925,
+    "rangtreffer": 0.557,
+    "elf_punkte": 1760.6,
+    "elf_anteil_vom_ideal": 0.561
+   },
+   "T": {
+    "fehler": 40.075,
+    "fehler_nur_gespielte": 51.026,
+    "rangtreffer": 0.558,
+    "elf_punkte": 1773.8,
+    "elf_anteil_vom_ideal": 0.566
+   },
+   "fehler_je_position": {
+    "M": {
+     "1": 33.5,
+     "2": 39.7,
+     "3": 40.7,
+     "4": 44.3,
+     "None": 1.9
+    },
+    "Q": {
+     "1": 33.4,
+     "2": 39.3,
+     "3": 40.5,
+     "4": 44.6,
+     "None": 1.8
+    },
+    "R": {
+     "1": 32.8,
+     "2": 39.6,
+     "3": 40.8,
+     "4": 43.8,
+     "None": 1.1
+    },
+    "T": {
+     "1": 33.2,
+     "2": 39.5,
+     "3": 40.6,
+     "4": 44.2,
+     "None": 1.5
+    }
+   },
+   "komponenten": {
+    "Boden": {
+     "mittlere_punkte": 38.8,
+     "streuung": 33.2,
+     "r2_modell": 0.526,
+     "r2_nur_spielerhistorie": 0.233,
+     "rangkorrelation": 0.743
+    },
+    "Angriff": {
+     "mittlere_punkte": 32.3,
+     "streuung": 49.6,
+     "r2_modell": 0.155,
+     "r2_nur_spielerhistorie": 0.095,
+     "rangkorrelation": 0.474
+    },
+    "Spielergebnis": {
+     "mittlere_punkte": 3.4,
+     "streuung": 26.1,
+     "r2_modell": 0.19,
+     "r2_nur_spielerhistorie": 0.06,
+     "rangkorrelation": 0.406
+    },
+    "Torwart": {
+     "mittlere_punkte": 5.9,
+     "streuung": 25.1,
+     "r2_modell": 0.795,
+     "r2_nur_spielerhistorie": 0.794,
+     "rangkorrelation": 0.12
+    }
+   },
+   "risiko": {
+    "rangkorrelation_streuung_und_fehler": 0.187,
+    "mittlerer_fehler_niedrig_mittel_hoch": [
+     38.6,
+     46.3,
+     54.8
+    ],
+    "vorhergesagte_streuung_niedrig_mittel_hoch": [
+     29.9,
+     40.4,
+     53.2
+    ]
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_6_bis_9": {
+   "M": {
+    "fehler": 38.14,
+    "fehler_nur_gespielte": 44.699,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1658.0,
+    "elf_anteil_vom_ideal": 0.589
+   },
+   "Q": {
+    "fehler": 37.886,
+    "fehler_nur_gespielte": 44.509,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1704.0,
+    "elf_anteil_vom_ideal": 0.607
+   },
+   "R": {
+    "fehler": 38.011,
+    "fehler_nur_gespielte": 44.588,
+    "rangtreffer": 0.583,
+    "elf_punkte": 1629.5,
+    "elf_anteil_vom_ideal": 0.579
+   },
+   "T": {
+    "fehler": 37.958,
+    "fehler_nur_gespielte": 44.52,
+    "rangtreffer": 0.586,
+    "elf_punkte": 1647.25,
+    "elf_anteil_vom_ideal": 0.585
+   },
+   "fehler_je_position": {
+    "M": {
+     "1": 32.4,
+     "2": 37.2,
+     "3": 39.8,
+     "4": 41.5,
+     "None": 5.8
+    },
+    "Q": {
+     "1": 32.2,
+     "2": 37.0,
+     "3": 39.3,
+     "4": 41.3,
+     "None": 5.3
+    },
+    "R": {
+     "1": 31.8,
+     "2": 37.2,
+     "3": 39.7,
+     "4": 41.3,
+     "None": 2.1
+    },
+    "T": {
+     "1": 32.1,
+     "2": 37.1,
+     "3": 39.5,
+     "4": 41.3,
+     "None": 4.2
+    }
+   },
+   "komponenten": {
+    "Boden": {
+     "mittlere_punkte": 37.8,
+     "streuung": 31.6,
+     "r2_modell": 0.432,
+     "r2_nur_spielerhistorie": 0.198,
+     "rangkorrelation": 0.706
+    },
+    "Angriff": {
+     "mittlere_punkte": 26.9,
+     "streuung": 43.9,
+     "r2_modell": 0.213,
+     "r2_nur_spielerhistorie": 0.175,
+     "rangkorrelation": 0.473
+    },
+    "Spielergebnis": {
+     "mittlere_punkte": 3.0,
+     "streuung": 23.0,
+     "r2_modell": 0.191,
+     "r2_nur_spielerhistorie": 0.005,
+     "rangkorrelation": 0.414
+    },
+    "Torwart": {
+     "mittlere_punkte": 6.0,
+     "streuung": 26.0,
+     "r2_modell": 0.769,
+     "r2_nur_spielerhistorie": 0.767,
+     "rangkorrelation": 0.251
+    }
+   },
+   "risiko": {
+    "rangkorrelation_streuung_und_fehler": 0.247,
+    "mittlerer_fehler_niedrig_mittel_hoch": [
+     34.6,
+     40.7,
+     52.9
+    ],
+    "vorhergesagte_streuung_niedrig_mittel_hoch": [
+     31.4,
+     41.9,
+     54.3
+    ]
+   }
+  },
+  "Kontrolle_2026_27_Spieltag_1_bis_9": {
+   "M": {
+    "fehler": 39.299,
+    "fehler_nur_gespielte": 48.18,
+    "rangtreffer": 0.571,
+    "elf_punkte": 1716.556,
+    "elf_anteil_vom_ideal": 0.574
+   },
+   "Q": {
+    "fehler": 39.095,
+    "fehler_nur_gespielte": 48.05,
+    "rangtreffer": 0.568,
+    "elf_punkte": 1752.333,
+    "elf_anteil_vom_ideal": 0.587
+   },
+   "R": {
+    "fehler": 39.155,
+    "fehler_nur_gespielte": 47.99,
+    "rangtreffer": 0.569,
+    "elf_punkte": 1702.333,
+    "elf_anteil_vom_ideal": 0.569
+   },
+   "T": {
+    "fehler": 39.144,
+    "fehler_nur_gespielte": 48.013,
+    "rangtreffer": 0.57,
+    "elf_punkte": 1717.556,
+    "elf_anteil_vom_ideal": 0.574
+   },
+   "fehler_je_position": {
+    "M": {
+     "1": 33.0,
+     "2": 38.6,
+     "3": 40.3,
+     "4": 43.0,
+     "None": 4.7
+    },
+    "Q": {
+     "1": 32.9,
+     "2": 38.3,
+     "3": 40.0,
+     "4": 43.1,
+     "None": 4.3
+    },
+    "R": {
+     "1": 32.4,
+     "2": 38.6,
+     "3": 40.3,
+     "4": 42.7,
+     "None": 1.8
+    },
+    "T": {
+     "1": 32.7,
+     "2": 38.5,
+     "3": 40.1,
+     "4": 42.9,
+     "None": 3.5
+    }
+   },
+   "komponenten": {
+    "Boden": {
+     "mittlere_punkte": 38.4,
+     "streuung": 32.5,
+     "r2_modell": 0.485,
+     "r2_nur_spielerhistorie": 0.218,
+     "rangkorrelation": 0.726
+    },
+    "Angriff": {
+     "mittlere_punkte": 29.8,
+     "streuung": 47.1,
+     "r2_modell": 0.181,
+     "r2_nur_spielerhistorie": 0.13,
+     "rangkorrelation": 0.481
+    },
+    "Spielergebnis": {
+     "mittlere_punkte": 3.2,
+     "streuung": 24.7,
+     "r2_modell": 0.191,
+     "r2_nur_spielerhistorie": 0.038,
+     "rangkorrelation": 0.411
+    },
+    "Torwart": {
+     "mittlere_punkte": 6.0,
+     "streuung": 25.5,
+     "r2_modell": 0.782,
+     "r2_nur_spielerhistorie": 0.781,
+     "rangkorrelation": 0.129
+    }
+   },
+   "risiko": {
+    "rangkorrelation_streuung_und_fehler": 0.21,
+    "mittlerer_fehler_niedrig_mittel_hoch": [
+     36.7,
+     44.1,
+     53.5
+    ],
+    "vorhergesagte_streuung_niedrig_mittel_hoch": [
+     30.5,
+     41.1,
+     53.7
+    ]
+   }
+  }
+ },
+ "bremse": {
+  "M": 10000,
+  "komp": {
+   "Boden_Start": 100,
+   "Boden_Joker": 1000,
+   "Angriff_Start": 10000,
+   "Angriff_Joker": 1000,
+   "Spielergebnis_Start": 10000,
+   "Spielergebnis_Joker": 1000,
+   "Torwart_Start": 30000,
+   "Torwart_Joker": 30000
+  },
+  "position": {
+   "1": 10000,
+   "2": 3000,
+   "3": 10000,
+   "4": 1000
+  }
+ },
+ "urteil_anzahl_zeitraeume_besser_als_M": {
+  "Q": 3,
+  "R": 3,
+  "T": 3
+ },
+ "beispiele_letzter_pruefspieltag": [
+  {
+   "spieler": "8329",
+   "pos": 3,
+   "erwartet": 210,
+   "boden": 71,
+   "angriff": 127,
+   "spielergebnis": 22,
+   "torwart": 0,
+   "streuung": 89,
+   "echt": 241
+  },
+  {
+   "spieler": "1685",
+   "pos": 3,
+   "erwartet": 177,
+   "boden": 106,
+   "angriff": 65,
+   "spielergebnis": 22,
+   "torwart": 0,
+   "streuung": 63,
+   "echt": 277
+  },
+  {
+   "spieler": "7226",
+   "pos": 4,
+   "erwartet": 166,
+   "boden": 41,
+   "angriff": 117,
+   "spielergebnis": 19,
+   "torwart": 0,
+   "streuung": 86,
+   "echt": 276
+  },
+  {
+   "spieler": "2383",
+   "pos": 2,
+   "erwartet": 157,
+   "boden": 100,
+   "angriff": 41,
+   "spielergebnis": 29,
+   "torwart": 0,
+   "streuung": 49,
+   "echt": 132
+  },
+  {
+   "spieler": "1246",
+   "pos": 2,
+   "erwartet": 147,
+   "boden": 102,
+   "angriff": 32,
+   "spielergebnis": 24,
+   "torwart": 0,
+   "streuung": 45,
+   "echt": 73
+  },
+  {
+   "spieler": "1704",
+   "pos": 2,
+   "erwartet": 146,
+   "boden": 102,
+   "angriff": 23,
+   "spielergebnis": 31,
+   "torwart": 0,
+   "streuung": 44,
+   "echt": 99
+  }
+ ]
+}
