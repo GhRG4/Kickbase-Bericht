@@ -3,26 +3,9 @@
  "spiele_mit_torschuetzenquoten": 117,
  "ids_gesamt": 502,
  "ids_noch_ohne_namen_vorher": 502,
- "leere_antwort_von": "https://api.oddspapi.io/v4/players",
- "namen_geholt_nun_gesamt": 0,
- "verwendete_adresse": null,
- "ersatzweg_odds_antwort": {
-  "status": 200,
-  "namen_gefunden": 0,
-  "beispiele": [],
-  "oberste_felder": [
-   "fixtureId",
-   "participant1Id",
-   "participant2Id",
-   "sportId",
-   "tournamentId",
-   "seasonId",
-   "statusId",
-   "hasOdds",
-   "startTime",
-   "trueStartTime"
-  ]
- },
+ "antwortform": "dict: participants",
+ "namen_geholt_nun_gesamt": 14331,
+ "verwendete_adresse": "api.oddspapi.io/v4/players",
  "abrufe": [
   [
    "api.oddspapi.io/v4/players",
@@ -38,20 +21,270 @@
   ],
   [
    "api.oddspapi.io/v4/players",
-   1,
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
+   200,
+   ""
+  ],
+  [
+   "api.oddspapi.io/v4/players",
+   10,
    200,
    ""
   ]
  ],
  "zuordnung": {
   "spieler_quoten_gesamt": 5334,
-  "zugeordnet": 0,
-  "ohne_name": 5334,
-  "ohne_treffer": 0,
-  "beispiele_treffer": [],
-  "beispiele_ohne_treffer": []
+  "zugeordnet": 3790,
+  "ohne_name": 44,
+  "ohne_treffer": 1500,
+  "beispiele_treffer": [
+   {
+    "oddspapi": "Tigges, Steffen",
+    "kickbase": "Steffen Tigges",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Gotze, Felix",
+    "kickbase": "Felix Götze",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Baack, Tom",
+    "kickbase": "Tom Baack",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Le Joncour, Florian",
+    "kickbase": "Florian Le Joncour",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Obermair, Raphael",
+    "kickbase": "Raphael Obermair",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Conde, Amara",
+    "kickbase": "Amara Condé",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Adam, Raif",
+    "kickbase": "Raif Adam",
+    "wert": 1.0
+   },
+   {
+    "oddspapi": "Lippmann, Clemens",
+    "kickbase": "Clemens Lippmann",
+    "wert": 1.0
+   }
+  ],
+  "beispiele_ohne_treffer": [
+   "Klaas, Sebastian",
+   "Batista Meier, Oliver",
+   "Mickelson, Nicholas",
+   "Hoffmeier, Marcel",
+   "Curda, Laurin",
+   "Schmahl, Frederik",
+   "Campbell, William Cole",
+   "Awortwie-Grant, Nyamekye",
+   "Djuric, Luka",
+   "Mohr, Niklas",
+   "Pfeiffer, Luca",
+   "Leopold, Enzo"
+  ]
  },
  "tor_chance_pruefung": {
-  "einsaetze": 0
+  "einsaetze": 3166,
+  "tabelle": [
+   {
+    "quote_entspricht_chance": "0.00-0.05",
+    "spieler": 18,
+    "mittlere_chance_laut_quote": 0.046,
+    "tatsaechliche_torquote": 0.222
+   },
+   {
+    "quote_entspricht_chance": "0.05-0.10",
+    "spieler": 424,
+    "mittlere_chance_laut_quote": 0.079,
+    "tatsaechliche_torquote": 0.311
+   },
+   {
+    "quote_entspricht_chance": "0.10-0.20",
+    "spieler": 1174,
+    "mittlere_chance_laut_quote": 0.135,
+    "tatsaechliche_torquote": 0.368
+   },
+   {
+    "quote_entspricht_chance": "0.20-0.30",
+    "spieler": 741,
+    "mittlere_chance_laut_quote": 0.245,
+    "tatsaechliche_torquote": 0.528
+   },
+   {
+    "quote_entspricht_chance": "0.30-1.00",
+    "spieler": 809,
+    "mittlere_chance_laut_quote": 0.453,
+    "tatsaechliche_torquote": 0.676
+   }
+  ],
+  "torquote_alle": 0.476,
+  "mittlere_chance_laut_quote_alle": 0.234
  }
 }
