@@ -2,14 +2,14 @@
  "anytime_markt_id": "10730",
  "spiele_mit_torschuetzenquoten": 117,
  "ids_gesamt": 502,
- "ids_noch_ohne_namen_vorher": 502,
+ "ids_noch_ohne_namen_vorher": 10,
  "antwortform": "dict: participants",
  "namen_geholt_nun_gesamt": 14331,
  "verwendete_adresse": "api.oddspapi.io/v4/players",
  "abrufe": [
   [
    "api.oddspapi.io/v4/players",
-   50,
+   10,
    200,
    ""
   ],
@@ -195,96 +195,101 @@
   "ohne_treffer": 1500,
   "beispiele_treffer": [
    {
-    "oddspapi": "Tigges, Steffen",
-    "kickbase": "Steffen Tigges",
+    "oddspapi": "da Costa, Danny",
+    "kickbase": "Danny Da Costa",
     "wert": 1.0
    },
    {
-    "oddspapi": "Gotze, Felix",
-    "kickbase": "Felix Götze",
+    "oddspapi": "Katic, Nikola",
+    "kickbase": "Nikola Katic",
     "wert": 1.0
    },
    {
-    "oddspapi": "Baack, Tom",
-    "kickbase": "Tom Baack",
+    "oddspapi": "Becker, Timo",
+    "kickbase": "Timo Becker",
     "wert": 1.0
    },
    {
-    "oddspapi": "Le Joncour, Florian",
-    "kickbase": "Florian Le Joncour",
+    "oddspapi": "Kurucay, Hasan",
+    "kickbase": "Hasan Kuruçay",
     "wert": 1.0
    },
    {
-    "oddspapi": "Obermair, Raphael",
-    "kickbase": "Raphael Obermair",
+    "oddspapi": "Wober, Maximilian",
+    "kickbase": "Maximilian Wöber",
     "wert": 1.0
    },
    {
-    "oddspapi": "Conde, Amara",
-    "kickbase": "Amara Condé",
+    "oddspapi": "Tietz, Phillip",
+    "kickbase": "Phillip Tietz",
     "wert": 1.0
    },
    {
-    "oddspapi": "Adam, Raif",
-    "kickbase": "Raif Adam",
+    "oddspapi": "Hee-chan, Hwang",
+    "kickbase": "Hee-Chan Hwang",
     "wert": 1.0
    },
    {
-    "oddspapi": "Lippmann, Clemens",
-    "kickbase": "Clemens Lippmann",
+    "oddspapi": "Jae-sung, Lee",
+    "kickbase": "Jae-Sung Lee",
     "wert": 1.0
    }
   ],
   "beispiele_ohne_treffer": [
-   "Klaas, Sebastian",
-   "Batista Meier, Oliver",
-   "Mickelson, Nicholas",
-   "Hoffmeier, Marcel",
-   "Curda, Laurin",
-   "Schmahl, Frederik",
-   "Campbell, William Cole",
-   "Awortwie-Grant, Nyamekye",
-   "Djuric, Luka",
-   "Mohr, Niklas",
-   "Pfeiffer, Luca",
-   "Leopold, Enzo"
+   "Sylla, Moussa",
+   "Bell, Stefan",
+   "Ebimbe, Eric",
+   "Kohr, Dominik",
+   "Kawasaki, Sota",
+   "Ruoppi, Otto",
+   "Gruger, Max",
+   "Donkor, Anton",
+   "Bachmann, Janik",
+   "Fuhrich, Chris",
+   "Nartey, Nikolas",
+   "Boey, Sacha"
   ]
  },
  "tor_chance_pruefung": {
-  "einsaetze": 3166,
+  "einsaetze_mit_quote": 3166,
+  "einsaetze_gesamt": 3657,
+  "anteil_der_einsaetze_mit_quote": 0.866,
   "tabelle": [
    {
     "quote_entspricht_chance": "0.00-0.05",
     "spieler": 18,
     "mittlere_chance_laut_quote": 0.046,
-    "tatsaechliche_torquote": 0.222
+    "tatsaechliche_torquote": 0.0
    },
    {
     "quote_entspricht_chance": "0.05-0.10",
     "spieler": 424,
     "mittlere_chance_laut_quote": 0.079,
-    "tatsaechliche_torquote": 0.311
+    "tatsaechliche_torquote": 0.019
    },
    {
     "quote_entspricht_chance": "0.10-0.20",
     "spieler": 1174,
     "mittlere_chance_laut_quote": 0.135,
-    "tatsaechliche_torquote": 0.368
+    "tatsaechliche_torquote": 0.051
    },
    {
     "quote_entspricht_chance": "0.20-0.30",
     "spieler": 741,
     "mittlere_chance_laut_quote": 0.245,
-    "tatsaechliche_torquote": 0.528
+    "tatsaechliche_torquote": 0.132
    },
    {
     "quote_entspricht_chance": "0.30-1.00",
     "spieler": 809,
     "mittlere_chance_laut_quote": 0.453,
-    "tatsaechliche_torquote": 0.676
+    "tatsaechliche_torquote": 0.218
    }
   ],
-  "torquote_alle": 0.476,
+  "trennschaerfe_auc": 0.715,
+  "fehler_quadrat_quote": 0.1227,
+  "fehler_quadrat_nur_durchschnitt": 0.0964,
+  "torquote_alle": 0.108,
   "mittlere_chance_laut_quote_alle": 0.234
  }
 }
