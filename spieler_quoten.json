@@ -3,6 +3,7 @@
  "spiele_mit_torschuetzenquoten": 117,
  "ids_gesamt": 502,
  "ids_noch_ohne_namen_vorher": 502,
+ "leere_antwort_von": "https://api.oddspapi.io/v4/players",
  "namen_geholt_nun_gesamt": 0,
  "verwendete_adresse": null,
  "ersatzweg_odds_antwort": {
@@ -24,58 +25,22 @@
  },
  "abrufe": [
   [
-   "v5.oddspapi.io/en/players",
-   50,
-   401,
-   "{\"error\":401,\"message\":\"invalid apiKey\",\"code\":\"invalid_api_key\"}"
-  ],
-  [
    "api.oddspapi.io/v4/players",
    50,
-   400,
-   "{\"error\":{\"message\":\"Missing sportId parameter.\",\"code\":\"MISSING_PARAMETER\",\"details\":\"Please provide a valid sportId parameter (ex.: 1).\"}}"
-  ],
-  [
-   "api.oddspapi.io/en/players",
-   50,
-   404,
-   "{\"error\":{\"message\":\"Not Found\",\"code\":\"NOT_FOUND\",\"details\":\"The requested endpoint does not exist.\"}}"
-  ],
-  [
-   "v5.oddspapi.io/en/players",
-   10,
-   401,
-   "{\"error\":401,\"message\":\"invalid apiKey\",\"code\":\"invalid_api_key\"}"
+   200,
+   ""
   ],
   [
    "api.oddspapi.io/v4/players",
    10,
-   400,
-   "{\"error\":{\"message\":\"Missing sportId parameter.\",\"code\":\"MISSING_PARAMETER\",\"details\":\"Please provide a valid sportId parameter (ex.: 1).\"}}"
-  ],
-  [
-   "api.oddspapi.io/en/players",
-   10,
-   404,
-   "{\"error\":{\"message\":\"Not Found\",\"code\":\"NOT_FOUND\",\"details\":\"The requested endpoint does not exist.\"}}"
-  ],
-  [
-   "v5.oddspapi.io/en/players",
-   1,
-   401,
-   "{\"error\":401,\"message\":\"invalid apiKey\",\"code\":\"invalid_api_key\"}"
+   200,
+   ""
   ],
   [
    "api.oddspapi.io/v4/players",
    1,
-   400,
-   "{\"error\":{\"message\":\"Missing sportId parameter.\",\"code\":\"MISSING_PARAMETER\",\"details\":\"Please provide a valid sportId parameter (ex.: 1).\"}}"
-  ],
-  [
-   "api.oddspapi.io/en/players",
-   1,
-   404,
-   "{\"error\":{\"message\":\"Not Found\",\"code\":\"NOT_FOUND\",\"details\":\"The requested endpoint does not exist.\"}}"
+   200,
+   ""
   ]
  ],
  "zuordnung": {
