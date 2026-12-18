@@ -1,0 +1,526 @@
+{
+ "stand": "2026-12-18T07:23:11+00:00",
+ "spieltag": 14,
+ "prognose_stand_vom": "2026-12-17T09:56:54+00:00",
+ "spiele": [
+  {
+   "heim": "Bayern",
+   "gast": "Bremen",
+   "anpfiff": "2026-12-18T19:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Elversberg",
+   "gast": "Hamburg",
+   "anpfiff": "2026-12-19T14:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Mainz",
+   "gast": "Köln",
+   "anpfiff": "2026-12-19T14:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Augsburg",
+   "gast": "Paderborn",
+   "anpfiff": "2026-12-19T14:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Leverkusen",
+   "gast": "Frankfurt",
+   "anpfiff": "2026-12-19T14:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Leipzig",
+   "gast": "Dortmund",
+   "anpfiff": "2026-12-19T17:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Freiburg",
+   "gast": "Stuttgart",
+   "anpfiff": "2026-12-20T14:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Union Berlin",
+   "gast": "Hoffenheim",
+   "anpfiff": "2026-12-20T16:30:00Z",
+   "aufstellung_bekannt": false
+  },
+  {
+   "heim": "Schalke",
+   "gast": "M'gladbach",
+   "anpfiff": "2026-12-20T18:30:00Z",
+   "aufstellung_bekannt": false
+  }
+ ],
+ "challenges": [
+  {
+   "name": "MML Daily Challenge",
+   "regeln": {
+    "anzahl": 6,
+    "max_verein": 99,
+    "budget": 150000000,
+    "kapitaen": true,
+    "formationen_erlaubt": [
+     [
+      2,
+      2,
+      1
+     ]
+    ],
+    "hinweis": "Alle Spiele des Spieltags, Wertung: die 5 besten Spieltage der Saison"
+   },
+   "spieler_im_pool": 380,
+   "formationsvergleich": {
+    "1-1-3": {
+     "erwartet": 953,
+     "erlaubt": false
+    },
+    "1-2-2": {
+     "erwartet": 974,
+     "erlaubt": false
+    },
+    "1-3-1": {
+     "erwartet": 998,
+     "erlaubt": false
+    },
+    "2-1-2": {
+     "erwartet": 970,
+     "erlaubt": false
+    },
+    "2-2-1": {
+     "erwartet": 990,
+     "erlaubt": true
+    },
+    "3-1-1": {
+     "erwartet": 983,
+     "erlaubt": false
+    }
+   },
+   "teams": {
+    "Ausgewogen": {
+     "formation": "2-2-1",
+     "kapitaen": "Aleksandar Pavlović",
+     "preis_mio": 149.9,
+     "erwartet_gesamt": 990,
+     "streuung_ungefaehr": 137.0,
+     "spieler": [
+      {
+       "name": "Sven Ulreich",
+       "pos": 1,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 3.2,
+       "erwartet": 112,
+       "streuung": 59,
+       "einsatzchance": 0.72,
+       "liga_insider": 4,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Josip Stanišić",
+       "pos": 2,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 19.4,
+       "erwartet": 127,
+       "streuung": 45,
+       "einsatzchance": 0.84,
+       "liga_insider": 2,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Jarell Quansah",
+       "pos": 2,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 23.9,
+       "erwartet": 118,
+       "streuung": 50,
+       "einsatzchance": 0.9,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Aleksandar Pavlović",
+       "pos": 3,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 40.2,
+       "erwartet": 174,
+       "streuung": 50,
+       "einsatzchance": 0.91,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Aleix García",
+       "pos": 3,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 42.1,
+       "erwartet": 163,
+       "streuung": 58,
+       "einsatzchance": 0.93,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Afonso Moreira",
+       "pos": 4,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 21.1,
+       "erwartet": 122,
+       "streuung": 70,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      }
+     ]
+    },
+    "Sicher": {
+     "formation": "2-2-1",
+     "kapitaen": "Aleksandar Pavlović",
+     "preis_mio": 148.4,
+     "erwartet_gesamt": 987,
+     "streuung_ungefaehr": 135.0,
+     "spieler": [
+      {
+       "name": "Sven Ulreich",
+       "pos": 1,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 3.2,
+       "erwartet": 112,
+       "streuung": 59,
+       "einsatzchance": 0.72,
+       "liga_insider": 4,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Jonathan Tah",
+       "pos": 2,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 31.6,
+       "erwartet": 134,
+       "streuung": 44,
+       "einsatzchance": 0.86,
+       "liga_insider": 3,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Stefan Posch",
+       "pos": 2,
+       "team_name": "Mainz",
+       "gegner": "Köln",
+       "heim": true,
+       "preis": 10.2,
+       "erwartet": 109,
+       "streuung": 45,
+       "einsatzchance": 0.87,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Aleksandar Pavlović",
+       "pos": 3,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 40.2,
+       "erwartet": 174,
+       "streuung": 50,
+       "einsatzchance": 0.91,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Aleix García",
+       "pos": 3,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 42.1,
+       "erwartet": 163,
+       "streuung": 58,
+       "einsatzchance": 0.93,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Afonso Moreira",
+       "pos": 4,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 21.1,
+       "erwartet": 122,
+       "streuung": 70,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      }
+     ]
+    },
+    "Mutig": {
+     "formation": "2-2-1",
+     "kapitaen": "Aleksandar Pavlović",
+     "preis_mio": 145.1,
+     "erwartet_gesamt": 977,
+     "streuung_ungefaehr": 144.0,
+     "spieler": [
+      {
+       "name": "Sven Ulreich",
+       "pos": 1,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 3.2,
+       "erwartet": 112,
+       "streuung": 59,
+       "einsatzchance": 0.72,
+       "liga_insider": 4,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Dayot Upamecano",
+       "pos": 2,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 34.8,
+       "erwartet": 140,
+       "streuung": 50,
+       "einsatzchance": 0.82,
+       "liga_insider": 3,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Miguel Gutiérrez",
+       "pos": 2,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 30.2,
+       "erwartet": 135,
+       "streuung": 53,
+       "einsatzchance": 0.9,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Aleksandar Pavlović",
+       "pos": 3,
+       "team_name": "Bayern",
+       "gegner": "Bremen",
+       "heim": true,
+       "preis": 40.2,
+       "erwartet": 174,
+       "streuung": 50,
+       "einsatzchance": 0.91,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Lukas Emanuel Petkov",
+       "pos": 3,
+       "team_name": "Elversberg",
+       "gegner": "Hamburg",
+       "heim": true,
+       "preis": 15.6,
+       "erwartet": 121,
+       "streuung": 68,
+       "einsatzchance": 0.89,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Afonso Moreira",
+       "pos": 4,
+       "team_name": "Leverkusen",
+       "gegner": "Frankfurt",
+       "heim": true,
+       "preis": 21.1,
+       "erwartet": 122,
+       "streuung": 70,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "preis_leistung_top": [
+  {
+   "name": "Lukas Kübler",
+   "pos": 2,
+   "team_name": "Freiburg",
+   "gegner": "Stuttgart",
+   "preis": 0.7,
+   "erwartet": 54,
+   "streuung": 36,
+   "einsatzchance": 0.59,
+   "liga_insider": 3
+  },
+  {
+   "name": "Woo-Yeong Jeong",
+   "pos": 3,
+   "team_name": "Union Berlin",
+   "gegner": "Hoffenheim",
+   "preis": 0.5,
+   "erwartet": 43,
+   "streuung": 38,
+   "einsatzchance": 0.7,
+   "liga_insider": 3
+  },
+  {
+   "name": "Sven Ulreich",
+   "pos": 1,
+   "team_name": "Bayern",
+   "gegner": "Bremen",
+   "preis": 3.2,
+   "erwartet": 112,
+   "streuung": 59,
+   "einsatzchance": 0.72,
+   "liga_insider": 4
+  },
+  {
+   "name": "Fabian Bredlow",
+   "pos": 1,
+   "team_name": "Stuttgart",
+   "gegner": "Freiburg",
+   "preis": 1.0,
+   "erwartet": 49,
+   "streuung": 43,
+   "einsatzchance": 0.55,
+   "liga_insider": 4
+  },
+  {
+   "name": "Ron-Robert Zieler",
+   "pos": 1,
+   "team_name": "Köln",
+   "gegner": "Mainz",
+   "preis": 1.8,
+   "erwartet": 57,
+   "streuung": 47,
+   "einsatzchance": 0.53,
+   "liga_insider": 1
+  },
+  {
+   "name": "Luca Sirch",
+   "pos": 2,
+   "team_name": "Elversberg",
+   "gegner": "Hamburg",
+   "preis": 2.0,
+   "erwartet": 58,
+   "streuung": 36,
+   "einsatzchance": 0.62,
+   "liga_insider": 3
+  },
+  {
+   "name": "Lucas Höler",
+   "pos": 4,
+   "team_name": "Freiburg",
+   "gegner": "Stuttgart",
+   "preis": 1.6,
+   "erwartet": 45,
+   "streuung": 43,
+   "einsatzchance": 0.55,
+   "liga_insider": 3
+  },
+  {
+   "name": "Silvan Widmer",
+   "pos": 2,
+   "team_name": "Mainz",
+   "gegner": "Köln",
+   "preis": 2.2,
+   "erwartet": 54,
+   "streuung": 37,
+   "einsatzchance": 0.62,
+   "liga_insider": 3
+  },
+  {
+   "name": "Robin Hranác",
+   "pos": 2,
+   "team_name": "Hoffenheim",
+   "gegner": "Union Berlin",
+   "preis": 2.1,
+   "erwartet": 52,
+   "streuung": 32,
+   "einsatzchance": 0.5,
+   "liga_insider": 1
+  },
+  {
+   "name": "Rodrigo Ribeiro",
+   "pos": 4,
+   "team_name": "Augsburg",
+   "gegner": "Paderborn",
+   "preis": 2.2,
+   "erwartet": 52,
+   "streuung": 47,
+   "einsatzchance": 0.6,
+   "liga_insider": 4
+  },
+  {
+   "name": "Tom Zimmerschied",
+   "pos": 3,
+   "team_name": "Elversberg",
+   "gegner": "Hamburg",
+   "preis": 2.3,
+   "erwartet": 53,
+   "streuung": 42,
+   "einsatzchance": 0.51,
+   "liga_insider": 2
+  },
+  {
+   "name": "Dan-Axel Zagadou",
+   "pos": 2,
+   "team_name": "Stuttgart",
+   "gegner": "Freiburg",
+   "preis": 2.7,
+   "erwartet": 58,
+   "streuung": 36,
+   "einsatzchance": 0.52,
+   "liga_insider": 3
+  }
+ ],
+ "hinweise": [
+  "Preise und Ligainsider-Werte stammen aus dem letzten Prognose-Stand.",
+  "Statuscodes 1, 16, 32 sind ausgeschlossen (Annahme: verletzt oder gesperrt)."
+ ]
+}
