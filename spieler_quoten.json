@@ -188,6 +188,27 @@
    ""
   ]
  ],
+ "merkmale_gespeichert": {
+  "spiele": 117,
+  "spieler_gesamt": 3790,
+  "anzahl_mit_wert": {
+   "tor_ja": 3790,
+   "tor": 3790,
+   "vorlage_ja": 2420,
+   "vorlage": 2420,
+   "schuesse_ja": 2620,
+   "schuesse": 2620,
+   "aufs_tor_ja": 2607,
+   "aufs_tor": 2607,
+   "tackles_ja": 2463,
+   "tackles": 2463,
+   "fouls_ja": 3244,
+   "fouls": 3244,
+   "karte": 3512,
+   "paraden_ja": 0,
+   "paraden": 0
+  }
+ },
  "zuordnung": {
   "spieler_quoten_gesamt": 5334,
   "zugeordnet": 3790,
@@ -195,59 +216,59 @@
   "ohne_treffer": 1500,
   "beispiele_treffer": [
    {
-    "oddspapi": "da Costa, Danny",
-    "kickbase": "Danny Da Costa",
+    "oddspapi": "Tigges, Steffen",
+    "kickbase": "Steffen Tigges",
     "wert": 1.0
    },
    {
-    "oddspapi": "Katic, Nikola",
-    "kickbase": "Nikola Katic",
+    "oddspapi": "Gotze, Felix",
+    "kickbase": "Felix Götze",
     "wert": 1.0
    },
    {
-    "oddspapi": "Becker, Timo",
-    "kickbase": "Timo Becker",
+    "oddspapi": "Baack, Tom",
+    "kickbase": "Tom Baack",
     "wert": 1.0
    },
    {
-    "oddspapi": "Kurucay, Hasan",
-    "kickbase": "Hasan Kuruçay",
+    "oddspapi": "Le Joncour, Florian",
+    "kickbase": "Florian Le Joncour",
     "wert": 1.0
    },
    {
-    "oddspapi": "Wober, Maximilian",
-    "kickbase": "Maximilian Wöber",
+    "oddspapi": "Obermair, Raphael",
+    "kickbase": "Raphael Obermair",
     "wert": 1.0
    },
    {
-    "oddspapi": "Tietz, Phillip",
-    "kickbase": "Phillip Tietz",
+    "oddspapi": "Conde, Amara",
+    "kickbase": "Amara Condé",
     "wert": 1.0
    },
    {
-    "oddspapi": "Hee-chan, Hwang",
-    "kickbase": "Hee-Chan Hwang",
+    "oddspapi": "Adam, Raif",
+    "kickbase": "Raif Adam",
     "wert": 1.0
    },
    {
-    "oddspapi": "Jae-sung, Lee",
-    "kickbase": "Jae-Sung Lee",
+    "oddspapi": "Lippmann, Clemens",
+    "kickbase": "Clemens Lippmann",
     "wert": 1.0
    }
   ],
   "beispiele_ohne_treffer": [
-   "Sylla, Moussa",
-   "Bell, Stefan",
-   "Ebimbe, Eric",
-   "Kohr, Dominik",
-   "Kawasaki, Sota",
-   "Ruoppi, Otto",
-   "Gruger, Max",
-   "Donkor, Anton",
-   "Bachmann, Janik",
-   "Fuhrich, Chris",
-   "Nartey, Nikolas",
-   "Boey, Sacha"
+   "Klaas, Sebastian",
+   "Batista Meier, Oliver",
+   "Mickelson, Nicholas",
+   "Hoffmeier, Marcel",
+   "Curda, Laurin",
+   "Schmahl, Frederik",
+   "Campbell, William Cole",
+   "Awortwie-Grant, Nyamekye",
+   "Djuric, Luka",
+   "Mohr, Niklas",
+   "Pfeiffer, Luca",
+   "Leopold, Enzo"
   ]
  },
  "tor_chance_pruefung": {
@@ -286,7 +307,7 @@
     "tatsaechliche_torquote": 0.218
    }
   ],
-  "trennschaerfe_auc": 0.715,
+  "trennschaerfe_auc": 0.716,
   "fehler_quadrat_quote": 0.1227,
   "fehler_quadrat_nur_durchschnitt": 0.0964,
   "torquote_alle": 0.108,
