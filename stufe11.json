@@ -1,0 +1,115 @@
+{
+ "merkmale": [
+  "tor_ja",
+  "tor",
+  "vorlage_ja",
+  "vorlage",
+  "schuesse_ja",
+  "schuesse",
+  "aufs_tor_ja",
+  "aufs_tor",
+  "tackles_ja",
+  "tackles",
+  "fouls_ja",
+  "fouls",
+  "karte",
+  "paraden_ja",
+  "paraden"
+ ],
+ "spieltage": 9,
+ "anteil_kandidaten_mit_quote": 0.666,
+ "quoten_gegen_modellabweichung": {
+  "tor -> Angriff": {
+   "spieler": 2113,
+   "rangkorrelation": -0.05
+  },
+  "vorlage -> Angriff": {
+   "spieler": 1197,
+   "rangkorrelation": -0.038
+  },
+  "schuesse -> Angriff": {
+   "spieler": 1215,
+   "rangkorrelation": -0.096
+  },
+  "aufs_tor -> Angriff": {
+   "spieler": 1215,
+   "rangkorrelation": -0.096
+  },
+  "tackles -> Boden": {
+   "spieler": 1186,
+   "rangkorrelation": 0.0
+  },
+  "fouls -> Boden": {
+   "spieler": 1794,
+   "rangkorrelation": -0.02
+  },
+  "karte -> Boden": {
+   "spieler": 2110,
+   "rangkorrelation": -0.013
+  },
+  "paraden -> Torwart (nur Torhüter)": {
+   "spieler": 0,
+   "rangkorrelation": null
+  }
+ },
+ "Spieltag_4_bis_9_nur_aus_frueheren_gelernt": {
+  "modell_ohne_quoten": {
+   "fehler": 37.871,
+   "fehler_nur_gespielte": 44.746,
+   "rangtreffer": 0.603,
+   "elf_punkte": 1854.0,
+   "elf_anteil_vom_ideal": 0.631
+  },
+  "modell_mit_quoten": {
+   "fehler": 37.954,
+   "fehler_nur_gespielte": 44.892,
+   "rangtreffer": 0.6,
+   "elf_punkte": 1843.833,
+   "elf_anteil_vom_ideal": 0.627
+  }
+ },
+ "Spieltag_1_bis_9_aus_den_uebrigen_Spieltagen_gelernt": {
+  "modell_ohne_quoten": {
+   "fehler": 39.095,
+   "fehler_nur_gespielte": 48.05,
+   "rangtreffer": 0.568,
+   "elf_punkte": 1752.333,
+   "elf_anteil_vom_ideal": 0.587
+  },
+  "modell_mit_quoten": {
+   "fehler": 39.152,
+   "fehler_nur_gespielte": 47.884,
+   "rangtreffer": 0.565,
+   "elf_punkte": 1746.0,
+   "elf_anteil_vom_ideal": 0.584
+  }
+ },
+ "fehler_je_position_Spieltag_4_bis_9_ohne": {
+  "1": 31.4,
+  "2": 37.1,
+  "3": 39.0,
+  "4": 41.7,
+  "None": 5.3
+ },
+ "fehler_je_position_Spieltag_4_bis_9_mit": {
+  "1": 31.5,
+  "2": 37.3,
+  "3": 38.7,
+  "4": 42.2,
+  "None": 6.0
+ },
+ "fehler_je_position_Spieltag_1_bis_9_ohne": {
+  "1": 32.9,
+  "2": 38.3,
+  "3": 40.0,
+  "4": 43.1,
+  "None": 4.3
+ },
+ "fehler_je_position_Spieltag_1_bis_9_mit": {
+  "1": 32.9,
+  "2": 38.5,
+  "3": 39.8,
+  "4": 43.4,
+  "None": 5.1
+ }
+}
